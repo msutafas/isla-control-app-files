@@ -1,0 +1,23 @@
+{
+ "version": "8.68.0",
+ "bytes": 171611842,
+ "sha256": "824639bc7704a4fdeb01341707d9e237d8d9d897afece321d63f714b232b4593",
+ "parte_bytes": 16000000,
+ "partes": [
+  "v8.68.0/IslaControl-v8.68.0.apk.p01",
+  "v8.68.0/IslaControl-v8.68.0.apk.p02",
+  "v8.68.0/IslaControl-v8.68.0.apk.p03",
+  "v8.68.0/IslaControl-v8.68.0.apk.p04",
+  "v8.68.0/IslaControl-v8.68.0.apk.p05",
+  "v8.68.0/IslaControl-v8.68.0.apk.p06",
+  "v8.68.0/IslaControl-v8.68.0.apk.p07",
+  "v8.68.0/IslaControl-v8.68.0.apk.p08",
+  "v8.68.0/IslaControl-v8.68.0.apk.p09",
+  "v8.68.0/IslaControl-v8.68.0.apk.p10",
+  "v8.68.0/IslaControl-v8.68.0.apk.p11"
+ ],
+ "notas": [
+  "El juego ya se actualiza solo",
+  "Descarga la versión nueva mientras juegas"
+ ]
+}
