@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.71.0** (175 MB)
+**Versión más reciente · newest version: 8.72.0** (175 MB)
 
-- Bosque nuevo: Palmeral del Valle, con guarapo
-- 8 lecturas nuevas con voz
-- Arreglos en la mina, la cueva y el negocio
+- Copa del Alisio: tres circuitos nuevos en Isla Turbo
+- Tres casos nuevos en Misterio del Faro
+- Las lecturas nuevas ya salen en todas las tablets
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.71.0` · the pieces are on the branch `v8.71.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.72.0` · the pieces are on the branch `v8.72.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.71.0.apk.p* > IslaControl-v8.71.0.apk
-sha256sum IslaControl-v8.71.0.apk
+cat IslaControl-v8.72.0.apk.p* > IslaControl-v8.72.0.apk
+sha256sum IslaControl-v8.72.0.apk
 ```
 
-sha256: `33db64fbcf4bbb0237044a5b26e559535451abe65e8e24296bad8c2a131fb8c5`
+sha256: `327c17e080530399f07d447f6263077505efd22083e4fd8d10115c72fc0be69d`

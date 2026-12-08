@@ -1,24 +1,24 @@
 {
- "version": "8.71.0",
- "bytes": 174788066,
- "sha256": "33db64fbcf4bbb0237044a5b26e559535451abe65e8e24296bad8c2a131fb8c5",
+ "version": "8.72.0",
+ "bytes": 174808546,
+ "sha256": "327c17e080530399f07d447f6263077505efd22083e4fd8d10115c72fc0be69d",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.71.0/IslaControl-v8.71.0.apk.p01",
-  "v8.71.0/IslaControl-v8.71.0.apk.p02",
-  "v8.71.0/IslaControl-v8.71.0.apk.p03",
-  "v8.71.0/IslaControl-v8.71.0.apk.p04",
-  "v8.71.0/IslaControl-v8.71.0.apk.p05",
-  "v8.71.0/IslaControl-v8.71.0.apk.p06",
-  "v8.71.0/IslaControl-v8.71.0.apk.p07",
-  "v8.71.0/IslaControl-v8.71.0.apk.p08",
-  "v8.71.0/IslaControl-v8.71.0.apk.p09",
-  "v8.71.0/IslaControl-v8.71.0.apk.p10",
-  "v8.71.0/IslaControl-v8.71.0.apk.p11"
+  "v8.72.0/IslaControl-v8.72.0.apk.p01",
+  "v8.72.0/IslaControl-v8.72.0.apk.p02",
+  "v8.72.0/IslaControl-v8.72.0.apk.p03",
+  "v8.72.0/IslaControl-v8.72.0.apk.p04",
+  "v8.72.0/IslaControl-v8.72.0.apk.p05",
+  "v8.72.0/IslaControl-v8.72.0.apk.p06",
+  "v8.72.0/IslaControl-v8.72.0.apk.p07",
+  "v8.72.0/IslaControl-v8.72.0.apk.p08",
+  "v8.72.0/IslaControl-v8.72.0.apk.p09",
+  "v8.72.0/IslaControl-v8.72.0.apk.p10",
+  "v8.72.0/IslaControl-v8.72.0.apk.p11"
  ],
  "notas": [
-  "Bosque nuevo: Palmeral del Valle, con guarapo",
-  "8 lecturas nuevas con voz",
-  "Arreglos en la mina, la cueva y el negocio"
+  "Copa del Alisio: tres circuitos nuevos en Isla Turbo",
+  "Tres casos nuevos en Misterio del Faro",
+  "Las lecturas nuevas ya salen en todas las tablets"
  ]
 }
