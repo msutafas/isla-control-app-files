@@ -1,23 +1,24 @@
 {
- "version": "8.69.0",
- "bytes": 171632322,
- "sha256": "a12908aa3cbefb746a029c88ab4c25fe3b504f64c11f498a49b9f20473840563",
+ "version": "8.70.0",
+ "bytes": 171640514,
+ "sha256": "39cbb72c3ae4bdc3bb2473f6191681906b5edb57ca47fe1591dd3257167a8d51",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.69.0/IslaControl-v8.69.0.apk.p01",
-  "v8.69.0/IslaControl-v8.69.0.apk.p02",
-  "v8.69.0/IslaControl-v8.69.0.apk.p03",
-  "v8.69.0/IslaControl-v8.69.0.apk.p04",
-  "v8.69.0/IslaControl-v8.69.0.apk.p05",
-  "v8.69.0/IslaControl-v8.69.0.apk.p06",
-  "v8.69.0/IslaControl-v8.69.0.apk.p07",
-  "v8.69.0/IslaControl-v8.69.0.apk.p08",
-  "v8.69.0/IslaControl-v8.69.0.apk.p09",
-  "v8.69.0/IslaControl-v8.69.0.apk.p10",
-  "v8.69.0/IslaControl-v8.69.0.apk.p11"
+  "v8.70.0/IslaControl-v8.70.0.apk.p01",
+  "v8.70.0/IslaControl-v8.70.0.apk.p02",
+  "v8.70.0/IslaControl-v8.70.0.apk.p03",
+  "v8.70.0/IslaControl-v8.70.0.apk.p04",
+  "v8.70.0/IslaControl-v8.70.0.apk.p05",
+  "v8.70.0/IslaControl-v8.70.0.apk.p06",
+  "v8.70.0/IslaControl-v8.70.0.apk.p07",
+  "v8.70.0/IslaControl-v8.70.0.apk.p08",
+  "v8.70.0/IslaControl-v8.70.0.apk.p09",
+  "v8.70.0/IslaControl-v8.70.0.apk.p10",
+  "v8.70.0/IslaControl-v8.70.0.apk.p11"
  ],
  "notas": [
-  "Un bosque nuevo: el Sabinar del Viento",
-  "Niebla del alisio: los arbustos dan el doble de bayas"
+  "Arreglos en el bosque y en otros juegos",
+  "Con amigos: ya no te echa al entrar pronto",
+  "Los arbustos enseñan las bayas que quedan"
  ]
 }
