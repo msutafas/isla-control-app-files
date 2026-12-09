@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.73.0** (175 MB)
+**Versión más reciente · newest version: 8.74.0** (175 MB)
 
-- Isla Blaster: dos islas nuevas, Volcán y Nevada
-- Vela latina: dos regatas nuevas
-- Arreglos pequeños en varios mundos
+- Un bosque nuevo: las Dunas del Sur
+- Más calles en Las Tablas y más vuelos
+- Tres casos nuevos en el Misterio del Faro
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.73.0` · the pieces are on the branch `v8.73.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.74.0` · the pieces are on the branch `v8.74.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.73.0.apk.p* > IslaControl-v8.73.0.apk
-sha256sum IslaControl-v8.73.0.apk
+cat IslaControl-v8.74.0.apk.p* > IslaControl-v8.74.0.apk
+sha256sum IslaControl-v8.74.0.apk
 ```
 
-sha256: `bd3d772c184320b3d9beb0d7981ec14d56e3088d9b86998175409df83c702a48`
+sha256: `910a3384241c7f23b825f600924e2ff81a1b0d6c735010a2d5ea842fddf2f86d`
