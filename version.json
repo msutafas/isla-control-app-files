@@ -1,24 +1,24 @@
 {
- "version": "8.74.0",
- "bytes": 174857698,
- "sha256": "910a3384241c7f23b825f600924e2ff81a1b0d6c735010a2d5ea842fddf2f86d",
+ "version": "8.75.0",
+ "bytes": 174869986,
+ "sha256": "c521428694e40e23ecc86065ab24e9b1b6bb163a9c433ab7d01c966161218b01",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.74.0/IslaControl-v8.74.0.apk.p01",
-  "v8.74.0/IslaControl-v8.74.0.apk.p02",
-  "v8.74.0/IslaControl-v8.74.0.apk.p03",
-  "v8.74.0/IslaControl-v8.74.0.apk.p04",
-  "v8.74.0/IslaControl-v8.74.0.apk.p05",
-  "v8.74.0/IslaControl-v8.74.0.apk.p06",
-  "v8.74.0/IslaControl-v8.74.0.apk.p07",
-  "v8.74.0/IslaControl-v8.74.0.apk.p08",
-  "v8.74.0/IslaControl-v8.74.0.apk.p09",
-  "v8.74.0/IslaControl-v8.74.0.apk.p10",
-  "v8.74.0/IslaControl-v8.74.0.apk.p11"
+  "v8.75.0/IslaControl-v8.75.0.apk.p01",
+  "v8.75.0/IslaControl-v8.75.0.apk.p02",
+  "v8.75.0/IslaControl-v8.75.0.apk.p03",
+  "v8.75.0/IslaControl-v8.75.0.apk.p04",
+  "v8.75.0/IslaControl-v8.75.0.apk.p05",
+  "v8.75.0/IslaControl-v8.75.0.apk.p06",
+  "v8.75.0/IslaControl-v8.75.0.apk.p07",
+  "v8.75.0/IslaControl-v8.75.0.apk.p08",
+  "v8.75.0/IslaControl-v8.75.0.apk.p09",
+  "v8.75.0/IslaControl-v8.75.0.apk.p10",
+  "v8.75.0/IslaControl-v8.75.0.apk.p11"
  ],
  "notas": [
-  "Un bosque nuevo: las Dunas del Sur",
-  "Más calles en Las Tablas y más vuelos",
-  "Tres casos nuevos en el Misterio del Faro"
+  "Junto a la hoguera y en la cabaña estás a salvo.",
+  "Ronda Rayo: la última pregunta ya no es fallo.",
+  "Arreglos en el huerto, el Misterio y el Blaster."
  ]
 }
