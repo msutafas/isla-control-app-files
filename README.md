@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.75.0** (175 MB)
+**Versión más reciente · newest version: 8.76.0** (175 MB)
 
-- Junto a la hoguera y en la cabaña estás a salvo.
-- Ronda Rayo: la última pregunta ya no es fallo.
-- Arreglos en el huerto, el Misterio y el Blaster.
+- Un bosque nuevo: el Barranco del Cardonal
+- Cuando llueve, el agua baja por el barranco
+- El juego se ve siempre en horizontal
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.75.0` · the pieces are on the branch `v8.75.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.76.0` · the pieces are on the branch `v8.76.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.75.0.apk.p* > IslaControl-v8.75.0.apk
-sha256sum IslaControl-v8.75.0.apk
+cat IslaControl-v8.76.0.apk.p* > IslaControl-v8.76.0.apk
+sha256sum IslaControl-v8.76.0.apk
 ```
 
-sha256: `c521428694e40e23ecc86065ab24e9b1b6bb163a9c433ab7d01c966161218b01`
+sha256: `9c55c303e39bdec6cd4b81f3a393223604f8326beec457293863389e20e2ad5a`
