@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.78.0** (175 MB)
+**Versión más reciente · newest version: 8.79.0** (175 MB)
 
-- Nuevo bosque: el Almendral de la Cumbre
-- Almendros en flor y noches de helada
-- Cuatro amigos nuevos por rescatar
+- Retos en vez de exámenes en la isla
+- Los Maestros enseñan trucos
+- Preguntas de revancha para ganar
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.78.0` · the pieces are on the branch `v8.78.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.79.0` · the pieces are on the branch `v8.79.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.78.0.apk.p* > IslaControl-v8.78.0.apk
-sha256sum IslaControl-v8.78.0.apk
+cat IslaControl-v8.79.0.apk.p* > IslaControl-v8.79.0.apk
+sha256sum IslaControl-v8.79.0.apk
 ```
 
-sha256: `e5a5a9b729e2b372e62b21efa1d4d2b719b2ca321249c39fb53a85fc049d82a8`
+sha256: `4607c8565f2938f7ab46a05a471eb2ea6a3ed4a60ba8dd8754eddebe90dead2f`
