@@ -1,24 +1,24 @@
 {
- "version": "8.76.0",
- "bytes": 174890466,
- "sha256": "9c55c303e39bdec6cd4b81f3a393223604f8326beec457293863389e20e2ad5a",
+ "version": "8.77.0",
+ "bytes": 174894562,
+ "sha256": "28271688cd8b0416543c2ff5f87fa996e09935eec61fe84b910fdc4d02e4bfe0",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.76.0/IslaControl-v8.76.0.apk.p01",
-  "v8.76.0/IslaControl-v8.76.0.apk.p02",
-  "v8.76.0/IslaControl-v8.76.0.apk.p03",
-  "v8.76.0/IslaControl-v8.76.0.apk.p04",
-  "v8.76.0/IslaControl-v8.76.0.apk.p05",
-  "v8.76.0/IslaControl-v8.76.0.apk.p06",
-  "v8.76.0/IslaControl-v8.76.0.apk.p07",
-  "v8.76.0/IslaControl-v8.76.0.apk.p08",
-  "v8.76.0/IslaControl-v8.76.0.apk.p09",
-  "v8.76.0/IslaControl-v8.76.0.apk.p10",
-  "v8.76.0/IslaControl-v8.76.0.apk.p11"
+  "v8.77.0/IslaControl-v8.77.0.apk.p01",
+  "v8.77.0/IslaControl-v8.77.0.apk.p02",
+  "v8.77.0/IslaControl-v8.77.0.apk.p03",
+  "v8.77.0/IslaControl-v8.77.0.apk.p04",
+  "v8.77.0/IslaControl-v8.77.0.apk.p05",
+  "v8.77.0/IslaControl-v8.77.0.apk.p06",
+  "v8.77.0/IslaControl-v8.77.0.apk.p07",
+  "v8.77.0/IslaControl-v8.77.0.apk.p08",
+  "v8.77.0/IslaControl-v8.77.0.apk.p09",
+  "v8.77.0/IslaControl-v8.77.0.apk.p10",
+  "v8.77.0/IslaControl-v8.77.0.apk.p11"
  ],
  "notas": [
-  "Un bosque nuevo: el Barranco del Cardonal",
-  "Cuando llueve, el agua baja por el barranco",
-  "El juego se ve siempre en horizontal"
+  "Todo cabe en el móvil puesto de lado",
+  "Botones del bosque más fáciles de tocar",
+  "El huerto y la mina, mejor en pantallas pequeñas"
  ]
 }
