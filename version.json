@@ -1,24 +1,24 @@
 {
- "version": "8.77.0",
- "bytes": 174894562,
- "sha256": "28271688cd8b0416543c2ff5f87fa996e09935eec61fe84b910fdc4d02e4bfe0",
+ "version": "8.78.0",
+ "bytes": 174910946,
+ "sha256": "e5a5a9b729e2b372e62b21efa1d4d2b719b2ca321249c39fb53a85fc049d82a8",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.77.0/IslaControl-v8.77.0.apk.p01",
-  "v8.77.0/IslaControl-v8.77.0.apk.p02",
-  "v8.77.0/IslaControl-v8.77.0.apk.p03",
-  "v8.77.0/IslaControl-v8.77.0.apk.p04",
-  "v8.77.0/IslaControl-v8.77.0.apk.p05",
-  "v8.77.0/IslaControl-v8.77.0.apk.p06",
-  "v8.77.0/IslaControl-v8.77.0.apk.p07",
-  "v8.77.0/IslaControl-v8.77.0.apk.p08",
-  "v8.77.0/IslaControl-v8.77.0.apk.p09",
-  "v8.77.0/IslaControl-v8.77.0.apk.p10",
-  "v8.77.0/IslaControl-v8.77.0.apk.p11"
+  "v8.78.0/IslaControl-v8.78.0.apk.p01",
+  "v8.78.0/IslaControl-v8.78.0.apk.p02",
+  "v8.78.0/IslaControl-v8.78.0.apk.p03",
+  "v8.78.0/IslaControl-v8.78.0.apk.p04",
+  "v8.78.0/IslaControl-v8.78.0.apk.p05",
+  "v8.78.0/IslaControl-v8.78.0.apk.p06",
+  "v8.78.0/IslaControl-v8.78.0.apk.p07",
+  "v8.78.0/IslaControl-v8.78.0.apk.p08",
+  "v8.78.0/IslaControl-v8.78.0.apk.p09",
+  "v8.78.0/IslaControl-v8.78.0.apk.p10",
+  "v8.78.0/IslaControl-v8.78.0.apk.p11"
  ],
  "notas": [
-  "Todo cabe en el móvil puesto de lado",
-  "Botones del bosque más fáciles de tocar",
-  "El huerto y la mina, mejor en pantallas pequeñas"
+  "Nuevo bosque: el Almendral de la Cumbre",
+  "Almendros en flor y noches de helada",
+  "Cuatro amigos nuevos por rescatar"
  ]
 }
