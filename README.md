@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.80.0** (175 MB)
+**Versión más reciente · newest version: 8.81.0** (175 MB)
 
-- Las noches repetidas no pagan dos veces
-- La tarjeta de mañana avisa de la lluvia
-- Jugar con amigos: premios por día del campamento
+- Una cabra traviesa visita el campamento
+- Llévala a casa y te deja queso
+- Muros del almendral bien colocados
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.80.0` · the pieces are on the branch `v8.80.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.81.0` · the pieces are on the branch `v8.81.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.80.0.apk.p* > IslaControl-v8.80.0.apk
-sha256sum IslaControl-v8.80.0.apk
+cat IslaControl-v8.81.0.apk.p* > IslaControl-v8.81.0.apk
+sha256sum IslaControl-v8.81.0.apk
 ```
 
-sha256: `338ba1c1d6cc988b8d1c073416cd8349ae3c44e3a96c3649f6b2f141d9ddd819`
+sha256: `cbdaf242c3fbc7bb0d21ecbc801d9f95224f8909e388570ffc6ba4a97cb75c9e`
