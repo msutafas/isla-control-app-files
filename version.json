@@ -1,24 +1,24 @@
 {
- "version": "8.79.0",
- "bytes": 174910946,
- "sha256": "4607c8565f2938f7ab46a05a471eb2ea6a3ed4a60ba8dd8754eddebe90dead2f",
+ "version": "8.80.0",
+ "bytes": 174915042,
+ "sha256": "338ba1c1d6cc988b8d1c073416cd8349ae3c44e3a96c3649f6b2f141d9ddd819",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.79.0/IslaControl-v8.79.0.apk.p01",
-  "v8.79.0/IslaControl-v8.79.0.apk.p02",
-  "v8.79.0/IslaControl-v8.79.0.apk.p03",
-  "v8.79.0/IslaControl-v8.79.0.apk.p04",
-  "v8.79.0/IslaControl-v8.79.0.apk.p05",
-  "v8.79.0/IslaControl-v8.79.0.apk.p06",
-  "v8.79.0/IslaControl-v8.79.0.apk.p07",
-  "v8.79.0/IslaControl-v8.79.0.apk.p08",
-  "v8.79.0/IslaControl-v8.79.0.apk.p09",
-  "v8.79.0/IslaControl-v8.79.0.apk.p10",
-  "v8.79.0/IslaControl-v8.79.0.apk.p11"
+  "v8.80.0/IslaControl-v8.80.0.apk.p01",
+  "v8.80.0/IslaControl-v8.80.0.apk.p02",
+  "v8.80.0/IslaControl-v8.80.0.apk.p03",
+  "v8.80.0/IslaControl-v8.80.0.apk.p04",
+  "v8.80.0/IslaControl-v8.80.0.apk.p05",
+  "v8.80.0/IslaControl-v8.80.0.apk.p06",
+  "v8.80.0/IslaControl-v8.80.0.apk.p07",
+  "v8.80.0/IslaControl-v8.80.0.apk.p08",
+  "v8.80.0/IslaControl-v8.80.0.apk.p09",
+  "v8.80.0/IslaControl-v8.80.0.apk.p10",
+  "v8.80.0/IslaControl-v8.80.0.apk.p11"
  ],
  "notas": [
-  "Retos en vez de exámenes en la isla",
-  "Los Maestros enseñan trucos",
-  "Preguntas de revancha para ganar"
+  "Las noches repetidas no pagan dos veces",
+  "La tarjeta de mañana avisa de la lluvia",
+  "Jugar con amigos: premios por día del campamento"
  ]
 }

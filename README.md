@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.79.0** (175 MB)
+**Versión más reciente · newest version: 8.80.0** (175 MB)
 
-- Retos en vez de exámenes en la isla
-- Los Maestros enseñan trucos
-- Preguntas de revancha para ganar
+- Las noches repetidas no pagan dos veces
+- La tarjeta de mañana avisa de la lluvia
+- Jugar con amigos: premios por día del campamento
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.79.0` · the pieces are on the branch `v8.79.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.80.0` · the pieces are on the branch `v8.80.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.79.0.apk.p* > IslaControl-v8.79.0.apk
-sha256sum IslaControl-v8.79.0.apk
+cat IslaControl-v8.80.0.apk.p* > IslaControl-v8.80.0.apk
+sha256sum IslaControl-v8.80.0.apk
 ```
 
-sha256: `4607c8565f2938f7ab46a05a471eb2ea6a3ed4a60ba8dd8754eddebe90dead2f`
+sha256: `338ba1c1d6cc988b8d1c073416cd8349ae3c44e3a96c3649f6b2f141d9ddd819`
