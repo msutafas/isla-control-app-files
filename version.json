@@ -1,24 +1,24 @@
 {
- "version": "8.82.0",
- "bytes": 174935522,
- "sha256": "22815c1307bd74840dd987fd4d9536a64f02afcff3bf7bb70411514f4a7b6818",
+ "version": "8.83.0",
+ "bytes": 174943714,
+ "sha256": "3226fb7333f73319dc0c2c9867a4592cbc7ebee24eb3cac04b1f2340fa0542a2",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.82.0/IslaControl-v8.82.0.apk.p01",
-  "v8.82.0/IslaControl-v8.82.0.apk.p02",
-  "v8.82.0/IslaControl-v8.82.0.apk.p03",
-  "v8.82.0/IslaControl-v8.82.0.apk.p04",
-  "v8.82.0/IslaControl-v8.82.0.apk.p05",
-  "v8.82.0/IslaControl-v8.82.0.apk.p06",
-  "v8.82.0/IslaControl-v8.82.0.apk.p07",
-  "v8.82.0/IslaControl-v8.82.0.apk.p08",
-  "v8.82.0/IslaControl-v8.82.0.apk.p09",
-  "v8.82.0/IslaControl-v8.82.0.apk.p10",
-  "v8.82.0/IslaControl-v8.82.0.apk.p11"
+  "v8.83.0/IslaControl-v8.83.0.apk.p01",
+  "v8.83.0/IslaControl-v8.83.0.apk.p02",
+  "v8.83.0/IslaControl-v8.83.0.apk.p03",
+  "v8.83.0/IslaControl-v8.83.0.apk.p04",
+  "v8.83.0/IslaControl-v8.83.0.apk.p05",
+  "v8.83.0/IslaControl-v8.83.0.apk.p06",
+  "v8.83.0/IslaControl-v8.83.0.apk.p07",
+  "v8.83.0/IslaControl-v8.83.0.apk.p08",
+  "v8.83.0/IslaControl-v8.83.0.apk.p09",
+  "v8.83.0/IslaControl-v8.83.0.apk.p10",
+  "v8.83.0/IslaControl-v8.83.0.apk.p11"
  ],
  "notas": [
-  "Un cuervo esconde comida del campamento",
-  "Busca su escondite y recupéralo",
-  "La cabra y el escondite salen en el mapa"
+  "Rescate de pardelas en el bosque",
+  "Lleva la pardela a la oscuridad",
+  "Vuela hacia el mar"
  ]
 }

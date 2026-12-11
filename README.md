@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.82.0** (175 MB)
+**Versión más reciente · newest version: 8.83.0** (175 MB)
 
-- Un cuervo esconde comida del campamento
-- Busca su escondite y recupéralo
-- La cabra y el escondite salen en el mapa
+- Rescate de pardelas en el bosque
+- Lleva la pardela a la oscuridad
+- Vuela hacia el mar
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.82.0` · the pieces are on the branch `v8.82.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.83.0` · the pieces are on the branch `v8.83.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.82.0.apk.p* > IslaControl-v8.82.0.apk
-sha256sum IslaControl-v8.82.0.apk
+cat IslaControl-v8.83.0.apk.p* > IslaControl-v8.83.0.apk
+sha256sum IslaControl-v8.83.0.apk
 ```
 
-sha256: `22815c1307bd74840dd987fd4d9536a64f02afcff3bf7bb70411514f4a7b6818`
+sha256: `3226fb7333f73319dc0c2c9867a4592cbc7ebee24eb3cac04b1f2340fa0542a2`
