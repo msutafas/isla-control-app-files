@@ -1,24 +1,24 @@
 {
- "version": "8.85.0",
- "bytes": 174951906,
- "sha256": "0041b15b91584926a2723d41db0046ab7e383635558c916884d78e0b6119a5de",
+ "version": "8.86.0",
+ "bytes": 174964194,
+ "sha256": "b4601886f9fdcbaeba828ed0e68b6376b01a2d5486c57a03e7bc9fda62d67e29",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.85.0/IslaControl-v8.85.0.apk.p01",
-  "v8.85.0/IslaControl-v8.85.0.apk.p02",
-  "v8.85.0/IslaControl-v8.85.0.apk.p03",
-  "v8.85.0/IslaControl-v8.85.0.apk.p04",
-  "v8.85.0/IslaControl-v8.85.0.apk.p05",
-  "v8.85.0/IslaControl-v8.85.0.apk.p06",
-  "v8.85.0/IslaControl-v8.85.0.apk.p07",
-  "v8.85.0/IslaControl-v8.85.0.apk.p08",
-  "v8.85.0/IslaControl-v8.85.0.apk.p09",
-  "v8.85.0/IslaControl-v8.85.0.apk.p10",
-  "v8.85.0/IslaControl-v8.85.0.apk.p11"
+  "v8.86.0/IslaControl-v8.86.0.apk.p01",
+  "v8.86.0/IslaControl-v8.86.0.apk.p02",
+  "v8.86.0/IslaControl-v8.86.0.apk.p03",
+  "v8.86.0/IslaControl-v8.86.0.apk.p04",
+  "v8.86.0/IslaControl-v8.86.0.apk.p05",
+  "v8.86.0/IslaControl-v8.86.0.apk.p06",
+  "v8.86.0/IslaControl-v8.86.0.apk.p07",
+  "v8.86.0/IslaControl-v8.86.0.apk.p08",
+  "v8.86.0/IslaControl-v8.86.0.apk.p09",
+  "v8.86.0/IslaControl-v8.86.0.apk.p10",
+  "v8.86.0/IslaControl-v8.86.0.apk.p11"
  ],
  "notas": [
-  "Un meteorito cae en el bosque",
-  "Busca su cráter en el mapa",
-  "Pica trozos de roca del espacio"
+  "¡Fuego en el monte!",
+  "Apaga las llamas con agua de la charca",
+  "El meteorito cae en sitio despejado"
  ]
 }
