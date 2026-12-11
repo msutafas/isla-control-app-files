@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.84.0** (175 MB)
+**Versión más reciente · newest version: 8.85.0** (175 MB)
 
-- Mejoras en la cabra, el cuervo y la pardela
-- Los datos curiosos se leen mejor
-- Al salir del bosque no se pierde nada
+- Un meteorito cae en el bosque
+- Busca su cráter en el mapa
+- Pica trozos de roca del espacio
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.84.0` · the pieces are on the branch `v8.84.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.85.0` · the pieces are on the branch `v8.85.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.84.0.apk.p* > IslaControl-v8.84.0.apk
-sha256sum IslaControl-v8.84.0.apk
+cat IslaControl-v8.85.0.apk.p* > IslaControl-v8.85.0.apk
+sha256sum IslaControl-v8.85.0.apk
 ```
 
-sha256: `c86221d0050d55fc8aed457730f8bc1dec0ac4b38cc6bc7e3c8bfdeef6da7f00`
+sha256: `0041b15b91584926a2723d41db0046ab7e383635558c916884d78e0b6119a5de`
