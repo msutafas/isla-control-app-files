@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.86.0** (175 MB)
+**Versión más reciente · newest version: 8.87.0** (175 MB)
 
-- ¡Fuego en el monte!
-- Apaga las llamas con agua de la charca
-- El meteorito cae en sitio despejado
+- Mejoras en la isla
+- Siempre se puede ganar oro para la estatua
+- Los aldeanos ya no piden ayuda dos veces
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.86.0` · the pieces are on the branch `v8.86.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.87.0` · the pieces are on the branch `v8.87.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.86.0.apk.p* > IslaControl-v8.86.0.apk
-sha256sum IslaControl-v8.86.0.apk
+cat IslaControl-v8.87.0.apk.p* > IslaControl-v8.87.0.apk
+sha256sum IslaControl-v8.87.0.apk
 ```
 
-sha256: `b4601886f9fdcbaeba828ed0e68b6376b01a2d5486c57a03e7bc9fda62d67e29`
+sha256: `d1063b5ac664f14779bad2e1faddf2b9c399f2df5b08aaa340b627ee9330b660`

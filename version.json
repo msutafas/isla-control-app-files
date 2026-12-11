@@ -1,24 +1,24 @@
 {
- "version": "8.86.0",
- "bytes": 174964194,
- "sha256": "b4601886f9fdcbaeba828ed0e68b6376b01a2d5486c57a03e7bc9fda62d67e29",
+ "version": "8.87.0",
+ "bytes": 174968290,
+ "sha256": "d1063b5ac664f14779bad2e1faddf2b9c399f2df5b08aaa340b627ee9330b660",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.86.0/IslaControl-v8.86.0.apk.p01",
-  "v8.86.0/IslaControl-v8.86.0.apk.p02",
-  "v8.86.0/IslaControl-v8.86.0.apk.p03",
-  "v8.86.0/IslaControl-v8.86.0.apk.p04",
-  "v8.86.0/IslaControl-v8.86.0.apk.p05",
-  "v8.86.0/IslaControl-v8.86.0.apk.p06",
-  "v8.86.0/IslaControl-v8.86.0.apk.p07",
-  "v8.86.0/IslaControl-v8.86.0.apk.p08",
-  "v8.86.0/IslaControl-v8.86.0.apk.p09",
-  "v8.86.0/IslaControl-v8.86.0.apk.p10",
-  "v8.86.0/IslaControl-v8.86.0.apk.p11"
+  "v8.87.0/IslaControl-v8.87.0.apk.p01",
+  "v8.87.0/IslaControl-v8.87.0.apk.p02",
+  "v8.87.0/IslaControl-v8.87.0.apk.p03",
+  "v8.87.0/IslaControl-v8.87.0.apk.p04",
+  "v8.87.0/IslaControl-v8.87.0.apk.p05",
+  "v8.87.0/IslaControl-v8.87.0.apk.p06",
+  "v8.87.0/IslaControl-v8.87.0.apk.p07",
+  "v8.87.0/IslaControl-v8.87.0.apk.p08",
+  "v8.87.0/IslaControl-v8.87.0.apk.p09",
+  "v8.87.0/IslaControl-v8.87.0.apk.p10",
+  "v8.87.0/IslaControl-v8.87.0.apk.p11"
  ],
  "notas": [
-  "¡Fuego en el monte!",
-  "Apaga las llamas con agua de la charca",
-  "El meteorito cae en sitio despejado"
+  "Mejoras en la isla",
+  "Siempre se puede ganar oro para la estatua",
+  "Los aldeanos ya no piden ayuda dos veces"
  ]
 }
