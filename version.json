@@ -1,24 +1,24 @@
 {
- "version": "8.90.0",
- "bytes": 174972386,
- "sha256": "b71c301513a3cef3bc54c23803de645209552bfa290ccd0600f52a4dc3b5c614",
+ "version": "8.91.0",
+ "bytes": 174976482,
+ "sha256": "e28390b9f16b325a610d262bde5f9f45a2189b6511a77477c1f539b9ff4ce83e",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.90.0/IslaControl-v8.90.0.apk.p01",
-  "v8.90.0/IslaControl-v8.90.0.apk.p02",
-  "v8.90.0/IslaControl-v8.90.0.apk.p03",
-  "v8.90.0/IslaControl-v8.90.0.apk.p04",
-  "v8.90.0/IslaControl-v8.90.0.apk.p05",
-  "v8.90.0/IslaControl-v8.90.0.apk.p06",
-  "v8.90.0/IslaControl-v8.90.0.apk.p07",
-  "v8.90.0/IslaControl-v8.90.0.apk.p08",
-  "v8.90.0/IslaControl-v8.90.0.apk.p09",
-  "v8.90.0/IslaControl-v8.90.0.apk.p10",
-  "v8.90.0/IslaControl-v8.90.0.apk.p11"
+  "v8.91.0/IslaControl-v8.91.0.apk.p01",
+  "v8.91.0/IslaControl-v8.91.0.apk.p02",
+  "v8.91.0/IslaControl-v8.91.0.apk.p03",
+  "v8.91.0/IslaControl-v8.91.0.apk.p04",
+  "v8.91.0/IslaControl-v8.91.0.apk.p05",
+  "v8.91.0/IslaControl-v8.91.0.apk.p06",
+  "v8.91.0/IslaControl-v8.91.0.apk.p07",
+  "v8.91.0/IslaControl-v8.91.0.apk.p08",
+  "v8.91.0/IslaControl-v8.91.0.apk.p09",
+  "v8.91.0/IslaControl-v8.91.0.apk.p10",
+  "v8.91.0/IslaControl-v8.91.0.apk.p11"
  ],
  "notas": [
-  "La pausa ya no gasta tu tiempo de juego",
-  "Mejoras en el tesoro y en Alerta",
-  "El agua se mide en litros por minuto"
+  "Las misiones hechas ya no se pierden",
+  "Arreglos en la cabaña y la cueva del bosque",
+  "Mejoras en el menú"
  ]
 }
