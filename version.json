@@ -1,24 +1,24 @@
 {
- "version": "8.93.0",
- "bytes": 174988770,
- "sha256": "69849832d4d889a5c9af3c95e51266c8860d4d45010a56c7da7db7db9bbb77af",
+ "version": "8.94.0",
+ "bytes": 174996962,
+ "sha256": "9d61bacafe7ab53db905b54adce69c64a30a952d5eece72ddf77bd47bffe7cc7",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.93.0/IslaControl-v8.93.0.apk.p01",
-  "v8.93.0/IslaControl-v8.93.0.apk.p02",
-  "v8.93.0/IslaControl-v8.93.0.apk.p03",
-  "v8.93.0/IslaControl-v8.93.0.apk.p04",
-  "v8.93.0/IslaControl-v8.93.0.apk.p05",
-  "v8.93.0/IslaControl-v8.93.0.apk.p06",
-  "v8.93.0/IslaControl-v8.93.0.apk.p07",
-  "v8.93.0/IslaControl-v8.93.0.apk.p08",
-  "v8.93.0/IslaControl-v8.93.0.apk.p09",
-  "v8.93.0/IslaControl-v8.93.0.apk.p10",
-  "v8.93.0/IslaControl-v8.93.0.apk.p11"
+  "v8.94.0/IslaControl-v8.94.0.apk.p01",
+  "v8.94.0/IslaControl-v8.94.0.apk.p02",
+  "v8.94.0/IslaControl-v8.94.0.apk.p03",
+  "v8.94.0/IslaControl-v8.94.0.apk.p04",
+  "v8.94.0/IslaControl-v8.94.0.apk.p05",
+  "v8.94.0/IslaControl-v8.94.0.apk.p06",
+  "v8.94.0/IslaControl-v8.94.0.apk.p07",
+  "v8.94.0/IslaControl-v8.94.0.apk.p08",
+  "v8.94.0/IslaControl-v8.94.0.apk.p09",
+  "v8.94.0/IslaControl-v8.94.0.apk.p10",
+  "v8.94.0/IslaControl-v8.94.0.apk.p11"
  ],
  "notas": [
-  "Nuevo en el bosque: el perrito perdido",
-  "Un trofeo nuevo: Amigo de los perros",
+  "Nuevo en el bosque: la noche de los deseos",
+  "Los límites de tiempo, más seguros",
   "Pequeños arreglos"
  ]
 }
