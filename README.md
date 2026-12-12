@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.89.0** (175 MB)
+**Versión más reciente · newest version: 8.90.0** (175 MB)
 
-- La miel se hace con néctar
-- Mejoras en el Obby y el safari
-- Arreglos en pesca y en el faro
+- La pausa ya no gasta tu tiempo de juego
+- Mejoras en el tesoro y en Alerta
+- El agua se mide en litros por minuto
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.89.0` · the pieces are on the branch `v8.89.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.90.0` · the pieces are on the branch `v8.90.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.89.0.apk.p* > IslaControl-v8.89.0.apk
-sha256sum IslaControl-v8.89.0.apk
+cat IslaControl-v8.90.0.apk.p* > IslaControl-v8.90.0.apk
+sha256sum IslaControl-v8.90.0.apk
 ```
 
-sha256: `bda6608ee499b661d0469a6da28977b46cab219551524b91ba548eed4097d1ea`
+sha256: `b71c301513a3cef3bc54c23803de645209552bfa290ccd0600f52a4dc3b5c614`
