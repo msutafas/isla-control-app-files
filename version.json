@@ -1,24 +1,24 @@
 {
- "version": "8.87.0",
+ "version": "8.88.0",
  "bytes": 174968290,
- "sha256": "d1063b5ac664f14779bad2e1faddf2b9c399f2df5b08aaa340b627ee9330b660",
+ "sha256": "5f4e6d62d1119da2e7ef4601b1afed1fe381487225c3c85e4e492e8064d981df",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.87.0/IslaControl-v8.87.0.apk.p01",
-  "v8.87.0/IslaControl-v8.87.0.apk.p02",
-  "v8.87.0/IslaControl-v8.87.0.apk.p03",
-  "v8.87.0/IslaControl-v8.87.0.apk.p04",
-  "v8.87.0/IslaControl-v8.87.0.apk.p05",
-  "v8.87.0/IslaControl-v8.87.0.apk.p06",
-  "v8.87.0/IslaControl-v8.87.0.apk.p07",
-  "v8.87.0/IslaControl-v8.87.0.apk.p08",
-  "v8.87.0/IslaControl-v8.87.0.apk.p09",
-  "v8.87.0/IslaControl-v8.87.0.apk.p10",
-  "v8.87.0/IslaControl-v8.87.0.apk.p11"
+  "v8.88.0/IslaControl-v8.88.0.apk.p01",
+  "v8.88.0/IslaControl-v8.88.0.apk.p02",
+  "v8.88.0/IslaControl-v8.88.0.apk.p03",
+  "v8.88.0/IslaControl-v8.88.0.apk.p04",
+  "v8.88.0/IslaControl-v8.88.0.apk.p05",
+  "v8.88.0/IslaControl-v8.88.0.apk.p06",
+  "v8.88.0/IslaControl-v8.88.0.apk.p07",
+  "v8.88.0/IslaControl-v8.88.0.apk.p08",
+  "v8.88.0/IslaControl-v8.88.0.apk.p09",
+  "v8.88.0/IslaControl-v8.88.0.apk.p10",
+  "v8.88.0/IslaControl-v8.88.0.apk.p11"
  ],
  "notas": [
-  "Mejoras en la isla",
-  "Siempre se puede ganar oro para la estatua",
-  "Los aldeanos ya no piden ayuda dos veces"
+  "Cinco trofeos nuevos en el bosque",
+  "Batallas más justas",
+  "La heladería cuenta bien el IGIC"
  ]
 }
