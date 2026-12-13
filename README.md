@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.96.0** (175 MB)
+**Versión más reciente · newest version: 8.97.0** (175 MB)
 
-- Nuevo en el bosque: la colmena silvestre
-- Arreglos en Lengua y Ciencias
+- Nuevo en el bosque: noche de tormenta
+- Mi Pueblo: arreglo a medianoche
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.96.0` · the pieces are on the branch `v8.96.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.97.0` · the pieces are on the branch `v8.97.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.96.0.apk.p* > IslaControl-v8.96.0.apk
-sha256sum IslaControl-v8.96.0.apk
+cat IslaControl-v8.97.0.apk.p* > IslaControl-v8.97.0.apk
+sha256sum IslaControl-v8.97.0.apk
 ```
 
-sha256: `c4f2c01904a1a9e49229d884d2d51bcf52b204124f8e539a4ffc426a52303660`
+sha256: `1f8454205f0e86140c0e7ce58d75b584915f60d1b5e033368a0ea5ddacbe0e1e`

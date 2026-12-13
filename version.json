@@ -1,24 +1,24 @@
 {
- "version": "8.96.0",
- "bytes": 175009250,
- "sha256": "c4f2c01904a1a9e49229d884d2d51bcf52b204124f8e539a4ffc426a52303660",
+ "version": "8.97.0",
+ "bytes": 175013346,
+ "sha256": "1f8454205f0e86140c0e7ce58d75b584915f60d1b5e033368a0ea5ddacbe0e1e",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.96.0/IslaControl-v8.96.0.apk.p01",
-  "v8.96.0/IslaControl-v8.96.0.apk.p02",
-  "v8.96.0/IslaControl-v8.96.0.apk.p03",
-  "v8.96.0/IslaControl-v8.96.0.apk.p04",
-  "v8.96.0/IslaControl-v8.96.0.apk.p05",
-  "v8.96.0/IslaControl-v8.96.0.apk.p06",
-  "v8.96.0/IslaControl-v8.96.0.apk.p07",
-  "v8.96.0/IslaControl-v8.96.0.apk.p08",
-  "v8.96.0/IslaControl-v8.96.0.apk.p09",
-  "v8.96.0/IslaControl-v8.96.0.apk.p10",
-  "v8.96.0/IslaControl-v8.96.0.apk.p11"
+  "v8.97.0/IslaControl-v8.97.0.apk.p01",
+  "v8.97.0/IslaControl-v8.97.0.apk.p02",
+  "v8.97.0/IslaControl-v8.97.0.apk.p03",
+  "v8.97.0/IslaControl-v8.97.0.apk.p04",
+  "v8.97.0/IslaControl-v8.97.0.apk.p05",
+  "v8.97.0/IslaControl-v8.97.0.apk.p06",
+  "v8.97.0/IslaControl-v8.97.0.apk.p07",
+  "v8.97.0/IslaControl-v8.97.0.apk.p08",
+  "v8.97.0/IslaControl-v8.97.0.apk.p09",
+  "v8.97.0/IslaControl-v8.97.0.apk.p10",
+  "v8.97.0/IslaControl-v8.97.0.apk.p11"
  ],
  "notas": [
-  "Nuevo en el bosque: la colmena silvestre",
-  "Arreglos en Lengua y Ciencias",
+  "Nuevo en el bosque: noche de tormenta",
+  "Mi Pueblo: arreglo a medianoche",
   "Pequeños arreglos"
  ]
 }
