@@ -1,24 +1,24 @@
 {
- "version": "8.94.0",
- "bytes": 174996962,
- "sha256": "9d61bacafe7ab53db905b54adce69c64a30a952d5eece72ddf77bd47bffe7cc7",
+ "version": "8.95.0",
+ "bytes": 175001058,
+ "sha256": "39f1bba5d3fd1dd58f6991b57c7f69ec70eeafaf8f38a37dc9af8027706eaba0",
  "parte_bytes": 16000000,
  "partes": [
-  "v8.94.0/IslaControl-v8.94.0.apk.p01",
-  "v8.94.0/IslaControl-v8.94.0.apk.p02",
-  "v8.94.0/IslaControl-v8.94.0.apk.p03",
-  "v8.94.0/IslaControl-v8.94.0.apk.p04",
-  "v8.94.0/IslaControl-v8.94.0.apk.p05",
-  "v8.94.0/IslaControl-v8.94.0.apk.p06",
-  "v8.94.0/IslaControl-v8.94.0.apk.p07",
-  "v8.94.0/IslaControl-v8.94.0.apk.p08",
-  "v8.94.0/IslaControl-v8.94.0.apk.p09",
-  "v8.94.0/IslaControl-v8.94.0.apk.p10",
-  "v8.94.0/IslaControl-v8.94.0.apk.p11"
+  "v8.95.0/IslaControl-v8.95.0.apk.p01",
+  "v8.95.0/IslaControl-v8.95.0.apk.p02",
+  "v8.95.0/IslaControl-v8.95.0.apk.p03",
+  "v8.95.0/IslaControl-v8.95.0.apk.p04",
+  "v8.95.0/IslaControl-v8.95.0.apk.p05",
+  "v8.95.0/IslaControl-v8.95.0.apk.p06",
+  "v8.95.0/IslaControl-v8.95.0.apk.p07",
+  "v8.95.0/IslaControl-v8.95.0.apk.p08",
+  "v8.95.0/IslaControl-v8.95.0.apk.p09",
+  "v8.95.0/IslaControl-v8.95.0.apk.p10",
+  "v8.95.0/IslaControl-v8.95.0.apk.p11"
  ],
  "notas": [
-  "Nuevo en el bosque: la noche de los deseos",
-  "Los límites de tiempo, más seguros",
+  "Las respuestas se corrigen mejor",
+  "Arreglos en lecciones y ciencias",
   "Pequeños arreglos"
  ]
 }

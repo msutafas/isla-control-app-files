@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.94.0** (175 MB)
+**Versión más reciente · newest version: 8.95.0** (175 MB)
 
-- Nuevo en el bosque: la noche de los deseos
-- Los límites de tiempo, más seguros
+- Las respuestas se corrigen mejor
+- Arreglos en lecciones y ciencias
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.94.0` · the pieces are on the branch `v8.94.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.95.0` · the pieces are on the branch `v8.95.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.94.0.apk.p* > IslaControl-v8.94.0.apk
-sha256sum IslaControl-v8.94.0.apk
+cat IslaControl-v8.95.0.apk.p* > IslaControl-v8.95.0.apk
+sha256sum IslaControl-v8.95.0.apk
 ```
 
-sha256: `9d61bacafe7ab53db905b54adce69c64a30a952d5eece72ddf77bd47bffe7cc7`
+sha256: `39f1bba5d3fd1dd58f6991b57c7f69ec70eeafaf8f38a37dc9af8027706eaba0`
