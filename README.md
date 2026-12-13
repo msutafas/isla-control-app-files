@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.98.0** (175 MB)
+**Versión más reciente · newest version: 8.99.0** (175 MB)
 
-- Arreglos en la tormenta y la colmena
-- Más pruebas en el bosque
+- Nuevo bosque: las Cañadas del Teide
+- Cielo limpio: un cristal por mirar las estrellas
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.98.0` · the pieces are on the branch `v8.98.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.99.0` · the pieces are on the branch `v8.99.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.98.0.apk.p* > IslaControl-v8.98.0.apk
-sha256sum IslaControl-v8.98.0.apk
+cat IslaControl-v8.99.0.apk.p* > IslaControl-v8.99.0.apk
+sha256sum IslaControl-v8.99.0.apk
 ```
 
-sha256: `405925cce9f32c0ce895f6015986c8a1d224bb4ab2e12589ed20dc94804e0eaa`
+sha256: `37d4061787597a44587ee0d544d9bc308ecb57dbfea7453663767ed5e8cce929`
