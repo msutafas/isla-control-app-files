@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 8.97.0** (175 MB)
+**Versión más reciente · newest version: 8.98.0** (175 MB)
 
-- Nuevo en el bosque: noche de tormenta
-- Mi Pueblo: arreglo a medianoche
+- Arreglos en la tormenta y la colmena
+- Más pruebas en el bosque
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v8.97.0` · the pieces are on the branch `v8.97.0`. Unidos en orden dan el
+Los trozos están en la rama `v8.98.0` · the pieces are on the branch `v8.98.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v8.97.0.apk.p* > IslaControl-v8.97.0.apk
-sha256sum IslaControl-v8.97.0.apk
+cat IslaControl-v8.98.0.apk.p* > IslaControl-v8.98.0.apk
+sha256sum IslaControl-v8.98.0.apk
 ```
 
-sha256: `1f8454205f0e86140c0e7ce58d75b584915f60d1b5e033368a0ea5ddacbe0e1e`
+sha256: `405925cce9f32c0ce895f6015986c8a1d224bb4ab2e12589ed20dc94804e0eaa`
