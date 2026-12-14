@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.2.0** (175 MB)
+**Versión más reciente · newest version: 9.3.0** (175 MB)
 
-- La alfombra de flores, más grande
-- Arreglos en la mina y el safari
+- Arreglos en Isla Turbo y el Obby
+- El telescopio cabe en la pantalla
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.2.0` · the pieces are on the branch `v9.2.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.3.0` · the pieces are on the branch `v9.3.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.2.0.apk.p* > IslaControl-v9.2.0.apk
-sha256sum IslaControl-v9.2.0.apk
+cat IslaControl-v9.3.0.apk.p* > IslaControl-v9.3.0.apk
+sha256sum IslaControl-v9.3.0.apk
 ```
 
-sha256: `121c579f9c121bd22b18912f6e9cff04c9b881ae80140fab8fdbece5abb04431`
+sha256: `66125c04a8e5711d2d02b6962c11ccacb57292704784a1a583f74ff6694d885e`

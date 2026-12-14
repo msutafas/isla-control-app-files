@@ -1,24 +1,24 @@
 {
- "version": "9.2.0",
+ "version": "9.3.0",
  "bytes": 175054504,
- "sha256": "121c579f9c121bd22b18912f6e9cff04c9b881ae80140fab8fdbece5abb04431",
+ "sha256": "66125c04a8e5711d2d02b6962c11ccacb57292704784a1a583f74ff6694d885e",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.2.0/IslaControl-v9.2.0.apk.p01",
-  "v9.2.0/IslaControl-v9.2.0.apk.p02",
-  "v9.2.0/IslaControl-v9.2.0.apk.p03",
-  "v9.2.0/IslaControl-v9.2.0.apk.p04",
-  "v9.2.0/IslaControl-v9.2.0.apk.p05",
-  "v9.2.0/IslaControl-v9.2.0.apk.p06",
-  "v9.2.0/IslaControl-v9.2.0.apk.p07",
-  "v9.2.0/IslaControl-v9.2.0.apk.p08",
-  "v9.2.0/IslaControl-v9.2.0.apk.p09",
-  "v9.2.0/IslaControl-v9.2.0.apk.p10",
-  "v9.2.0/IslaControl-v9.2.0.apk.p11"
+  "v9.3.0/IslaControl-v9.3.0.apk.p01",
+  "v9.3.0/IslaControl-v9.3.0.apk.p02",
+  "v9.3.0/IslaControl-v9.3.0.apk.p03",
+  "v9.3.0/IslaControl-v9.3.0.apk.p04",
+  "v9.3.0/IslaControl-v9.3.0.apk.p05",
+  "v9.3.0/IslaControl-v9.3.0.apk.p06",
+  "v9.3.0/IslaControl-v9.3.0.apk.p07",
+  "v9.3.0/IslaControl-v9.3.0.apk.p08",
+  "v9.3.0/IslaControl-v9.3.0.apk.p09",
+  "v9.3.0/IslaControl-v9.3.0.apk.p10",
+  "v9.3.0/IslaControl-v9.3.0.apk.p11"
  ],
  "notas": [
-  "La alfombra de flores, más grande",
-  "Arreglos en la mina y el safari",
+  "Arreglos en Isla Turbo y el Obby",
+  "El telescopio cabe en la pantalla",
   "Pequeños arreglos"
  ]
 }
