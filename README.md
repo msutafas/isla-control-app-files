@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.0.0** (175 MB)
+**Versión más reciente · newest version: 9.1.0** (175 MB)
 
-- La rosa de los vientos: norte, sur, este y oeste
-- Un regalo del pastor y un trofeo nuevo
+- Nuevo bosque: las Viñas de La Geria
+- Uvas, picón y los volcanes de Timanfaya
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.0.0` · the pieces are on the branch `v9.0.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.1.0` · the pieces are on the branch `v9.1.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.0.0.apk.p* > IslaControl-v9.0.0.apk
-sha256sum IslaControl-v9.0.0.apk
+cat IslaControl-v9.1.0.apk.p* > IslaControl-v9.1.0.apk
+sha256sum IslaControl-v9.1.0.apk
 ```
 
-sha256: `b15420c5d49be79d9f169c7a74f2cdccd6376a49d6534c654331eae5cb572efc`
+sha256: `5500b76bb94b3f7c62c8d885ff37f0e8f1ce7e29220e170ca7f0c3c15abccaf2`
