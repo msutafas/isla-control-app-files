@@ -1,24 +1,24 @@
 {
- "version": "9.4.0",
- "bytes": 175058600,
- "sha256": "52dd5892c9efd8f5ea067de5e7d7a9ba037a8e59f72a52262a3cebedf67841a1",
+ "version": "9.5.0",
+ "bytes": 175062696,
+ "sha256": "361188e7b24b8426a99ef480b2472270953ccb680f5b0fff06eb91af1167880a",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.4.0/IslaControl-v9.4.0.apk.p01",
-  "v9.4.0/IslaControl-v9.4.0.apk.p02",
-  "v9.4.0/IslaControl-v9.4.0.apk.p03",
-  "v9.4.0/IslaControl-v9.4.0.apk.p04",
-  "v9.4.0/IslaControl-v9.4.0.apk.p05",
-  "v9.4.0/IslaControl-v9.4.0.apk.p06",
-  "v9.4.0/IslaControl-v9.4.0.apk.p07",
-  "v9.4.0/IslaControl-v9.4.0.apk.p08",
-  "v9.4.0/IslaControl-v9.4.0.apk.p09",
-  "v9.4.0/IslaControl-v9.4.0.apk.p10",
-  "v9.4.0/IslaControl-v9.4.0.apk.p11"
+  "v9.5.0/IslaControl-v9.5.0.apk.p01",
+  "v9.5.0/IslaControl-v9.5.0.apk.p02",
+  "v9.5.0/IslaControl-v9.5.0.apk.p03",
+  "v9.5.0/IslaControl-v9.5.0.apk.p04",
+  "v9.5.0/IslaControl-v9.5.0.apk.p05",
+  "v9.5.0/IslaControl-v9.5.0.apk.p06",
+  "v9.5.0/IslaControl-v9.5.0.apk.p07",
+  "v9.5.0/IslaControl-v9.5.0.apk.p08",
+  "v9.5.0/IslaControl-v9.5.0.apk.p09",
+  "v9.5.0/IslaControl-v9.5.0.apk.p10",
+  "v9.5.0/IslaControl-v9.5.0.apk.p11"
  ],
  "notas": [
-  "Arreglos en Isla Blaster",
-  "El bosque con amigos y a solas",
+  "El límite del día también en la isla",
+  "Preguntas mejor escritas",
   "Pequeños arreglos"
  ]
 }

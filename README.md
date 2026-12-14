@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.4.0** (175 MB)
+**Versión más reciente · newest version: 9.5.0** (175 MB)
 
-- Arreglos en Isla Blaster
-- El bosque con amigos y a solas
+- El límite del día también en la isla
+- Preguntas mejor escritas
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.4.0` · the pieces are on the branch `v9.4.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.5.0` · the pieces are on the branch `v9.5.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.4.0.apk.p* > IslaControl-v9.4.0.apk
-sha256sum IslaControl-v9.4.0.apk
+cat IslaControl-v9.5.0.apk.p* > IslaControl-v9.5.0.apk
+sha256sum IslaControl-v9.5.0.apk
 ```
 
-sha256: `52dd5892c9efd8f5ea067de5e7d7a9ba037a8e59f72a52262a3cebedf67841a1`
+sha256: `361188e7b24b8426a99ef480b2472270953ccb680f5b0fff06eb91af1167880a`
