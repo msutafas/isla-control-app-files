@@ -1,24 +1,24 @@
 {
- "version": "9.1.0",
- "bytes": 175050408,
- "sha256": "5500b76bb94b3f7c62c8d885ff37f0e8f1ce7e29220e170ca7f0c3c15abccaf2",
+ "version": "9.2.0",
+ "bytes": 175054504,
+ "sha256": "121c579f9c121bd22b18912f6e9cff04c9b881ae80140fab8fdbece5abb04431",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.1.0/IslaControl-v9.1.0.apk.p01",
-  "v9.1.0/IslaControl-v9.1.0.apk.p02",
-  "v9.1.0/IslaControl-v9.1.0.apk.p03",
-  "v9.1.0/IslaControl-v9.1.0.apk.p04",
-  "v9.1.0/IslaControl-v9.1.0.apk.p05",
-  "v9.1.0/IslaControl-v9.1.0.apk.p06",
-  "v9.1.0/IslaControl-v9.1.0.apk.p07",
-  "v9.1.0/IslaControl-v9.1.0.apk.p08",
-  "v9.1.0/IslaControl-v9.1.0.apk.p09",
-  "v9.1.0/IslaControl-v9.1.0.apk.p10",
-  "v9.1.0/IslaControl-v9.1.0.apk.p11"
+  "v9.2.0/IslaControl-v9.2.0.apk.p01",
+  "v9.2.0/IslaControl-v9.2.0.apk.p02",
+  "v9.2.0/IslaControl-v9.2.0.apk.p03",
+  "v9.2.0/IslaControl-v9.2.0.apk.p04",
+  "v9.2.0/IslaControl-v9.2.0.apk.p05",
+  "v9.2.0/IslaControl-v9.2.0.apk.p06",
+  "v9.2.0/IslaControl-v9.2.0.apk.p07",
+  "v9.2.0/IslaControl-v9.2.0.apk.p08",
+  "v9.2.0/IslaControl-v9.2.0.apk.p09",
+  "v9.2.0/IslaControl-v9.2.0.apk.p10",
+  "v9.2.0/IslaControl-v9.2.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: las Viñas de La Geria",
-  "Uvas, picón y los volcanes de Timanfaya",
+  "La alfombra de flores, más grande",
+  "Arreglos en la mina y el safari",
   "Pequeños arreglos"
  ]
 }
