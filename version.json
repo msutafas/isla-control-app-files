@@ -1,24 +1,24 @@
 {
- "version": "9.6.0",
- "bytes": 175100748,
- "sha256": "5cbba45b36fd2dac055d936a8026bf0a3379fc8ba48563992eab72c1c327f8a3",
+ "version": "9.6.1",
+ "bytes": 175104844,
+ "sha256": "d0d3568569b48081d6c45011254ad8d156e19ac48349db2a910a83a783d93e67",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.6.0/IslaControl-v9.6.0.apk.p01",
-  "v9.6.0/IslaControl-v9.6.0.apk.p02",
-  "v9.6.0/IslaControl-v9.6.0.apk.p03",
-  "v9.6.0/IslaControl-v9.6.0.apk.p04",
-  "v9.6.0/IslaControl-v9.6.0.apk.p05",
-  "v9.6.0/IslaControl-v9.6.0.apk.p06",
-  "v9.6.0/IslaControl-v9.6.0.apk.p07",
-  "v9.6.0/IslaControl-v9.6.0.apk.p08",
-  "v9.6.0/IslaControl-v9.6.0.apk.p09",
-  "v9.6.0/IslaControl-v9.6.0.apk.p10",
-  "v9.6.0/IslaControl-v9.6.0.apk.p11"
+  "v9.6.1/IslaControl-v9.6.1.apk.p01",
+  "v9.6.1/IslaControl-v9.6.1.apk.p02",
+  "v9.6.1/IslaControl-v9.6.1.apk.p03",
+  "v9.6.1/IslaControl-v9.6.1.apk.p04",
+  "v9.6.1/IslaControl-v9.6.1.apk.p05",
+  "v9.6.1/IslaControl-v9.6.1.apk.p06",
+  "v9.6.1/IslaControl-v9.6.1.apk.p07",
+  "v9.6.1/IslaControl-v9.6.1.apk.p08",
+  "v9.6.1/IslaControl-v9.6.1.apk.p09",
+  "v9.6.1/IslaControl-v9.6.1.apk.p10",
+  "v9.6.1/IslaControl-v9.6.1.apk.p11"
  ],
  "notas": [
-  "Eclipse de luna en el bosque",
-  "El punto limpio: recicla la basura",
-  "Arreglo: carreras con amigos"
+  "El eclipse y el reciclaje, mejorados",
+  "Los contenedores, a la entrada",
+  "Pequeños arreglos"
  ]
 }

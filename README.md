@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.6.0** (175 MB)
+**Versión más reciente · newest version: 9.6.1** (175 MB)
 
-- Eclipse de luna en el bosque
-- El punto limpio: recicla la basura
-- Arreglo: carreras con amigos
+- El eclipse y el reciclaje, mejorados
+- Los contenedores, a la entrada
+- Pequeños arreglos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.6.0` · the pieces are on the branch `v9.6.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.6.1` · the pieces are on the branch `v9.6.1`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.6.0.apk.p* > IslaControl-v9.6.0.apk
-sha256sum IslaControl-v9.6.0.apk
+cat IslaControl-v9.6.1.apk.p* > IslaControl-v9.6.1.apk
+sha256sum IslaControl-v9.6.1.apk
 ```
 
-sha256: `5cbba45b36fd2dac055d936a8026bf0a3379fc8ba48563992eab72c1c327f8a3`
+sha256: `d0d3568569b48081d6c45011254ad8d156e19ac48349db2a910a83a783d93e67`
