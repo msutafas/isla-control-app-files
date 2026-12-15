@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.6.1** (175 MB)
+**Versión más reciente · newest version: 9.7.0** (175 MB)
 
-- El eclipse y el reciclaje, mejorados
-- Los contenedores, a la entrada
+- Nuevo bosque: la Caldera de Taburiente
+- Las fiestas ya no tapan el paso
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.6.1` · the pieces are on the branch `v9.6.1`. Unidos en orden dan el
+Los trozos están en la rama `v9.7.0` · the pieces are on the branch `v9.7.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.6.1.apk.p* > IslaControl-v9.6.1.apk
-sha256sum IslaControl-v9.6.1.apk
+cat IslaControl-v9.7.0.apk.p* > IslaControl-v9.7.0.apk
+sha256sum IslaControl-v9.7.0.apk
 ```
 
-sha256: `d0d3568569b48081d6c45011254ad8d156e19ac48349db2a910a83a783d93e67`
+sha256: `d35f7a7e0b7948c65293e5f37146c83a07e0a4eb4f386eb0bb0f91d6b9869350`
