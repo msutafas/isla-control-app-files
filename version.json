@@ -1,24 +1,24 @@
 {
- "version": "9.8.1",
+ "version": "9.8.3",
  "bytes": 175142124,
- "sha256": "6f61847ed029bfa98367d36d717e0bea4bff409b72ad85e04f4a08d8cdecfd71",
+ "sha256": "83d5e3617f223085c5db344776a51452b262ffc742940c4798bebeff94ede12b",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.8.1/IslaControl-v9.8.1.apk.p01",
-  "v9.8.1/IslaControl-v9.8.1.apk.p02",
-  "v9.8.1/IslaControl-v9.8.1.apk.p03",
-  "v9.8.1/IslaControl-v9.8.1.apk.p04",
-  "v9.8.1/IslaControl-v9.8.1.apk.p05",
-  "v9.8.1/IslaControl-v9.8.1.apk.p06",
-  "v9.8.1/IslaControl-v9.8.1.apk.p07",
-  "v9.8.1/IslaControl-v9.8.1.apk.p08",
-  "v9.8.1/IslaControl-v9.8.1.apk.p09",
-  "v9.8.1/IslaControl-v9.8.1.apk.p10",
-  "v9.8.1/IslaControl-v9.8.1.apk.p11"
+  "v9.8.3/IslaControl-v9.8.3.apk.p01",
+  "v9.8.3/IslaControl-v9.8.3.apk.p02",
+  "v9.8.3/IslaControl-v9.8.3.apk.p03",
+  "v9.8.3/IslaControl-v9.8.3.apk.p04",
+  "v9.8.3/IslaControl-v9.8.3.apk.p05",
+  "v9.8.3/IslaControl-v9.8.3.apk.p06",
+  "v9.8.3/IslaControl-v9.8.3.apk.p07",
+  "v9.8.3/IslaControl-v9.8.3.apk.p08",
+  "v9.8.3/IslaControl-v9.8.3.apk.p09",
+  "v9.8.3/IslaControl-v9.8.3.apk.p10",
+  "v9.8.3/IslaControl-v9.8.3.apk.p11"
  ],
  "notas": [
-  "Los sucesos del bosque, mejor juntos",
-  "La colmena y la tea, arregladas",
-  "Pequeños arreglos"
+  "El principio del bosque, más claro",
+  "Avisos de noche y de fuego",
+  "Arreglos en el faro y la Caldera"
  ]
 }
