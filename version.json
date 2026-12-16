@@ -1,24 +1,24 @@
 {
- "version": "9.7.0",
- "bytes": 175121644,
- "sha256": "d35f7a7e0b7948c65293e5f37146c83a07e0a4eb4f386eb0bb0f91d6b9869350",
+ "version": "9.8.0",
+ "bytes": 175142124,
+ "sha256": "7edbe23e0ee4099bb18336624728ca9173cca539944f45bc132afd4bf5a1ad8f",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.7.0/IslaControl-v9.7.0.apk.p01",
-  "v9.7.0/IslaControl-v9.7.0.apk.p02",
-  "v9.7.0/IslaControl-v9.7.0.apk.p03",
-  "v9.7.0/IslaControl-v9.7.0.apk.p04",
-  "v9.7.0/IslaControl-v9.7.0.apk.p05",
-  "v9.7.0/IslaControl-v9.7.0.apk.p06",
-  "v9.7.0/IslaControl-v9.7.0.apk.p07",
-  "v9.7.0/IslaControl-v9.7.0.apk.p08",
-  "v9.7.0/IslaControl-v9.7.0.apk.p09",
-  "v9.7.0/IslaControl-v9.7.0.apk.p10",
-  "v9.7.0/IslaControl-v9.7.0.apk.p11"
+  "v9.8.0/IslaControl-v9.8.0.apk.p01",
+  "v9.8.0/IslaControl-v9.8.0.apk.p02",
+  "v9.8.0/IslaControl-v9.8.0.apk.p03",
+  "v9.8.0/IslaControl-v9.8.0.apk.p04",
+  "v9.8.0/IslaControl-v9.8.0.apk.p05",
+  "v9.8.0/IslaControl-v9.8.0.apk.p06",
+  "v9.8.0/IslaControl-v9.8.0.apk.p07",
+  "v9.8.0/IslaControl-v9.8.0.apk.p08",
+  "v9.8.0/IslaControl-v9.8.0.apk.p09",
+  "v9.8.0/IslaControl-v9.8.0.apk.p10",
+  "v9.8.0/IslaControl-v9.8.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: la Caldera de Taburiente",
-  "Las fiestas ya no tapan el paso",
+  "Nuevo: sigue el rastro de huellas",
+  "La Caldera, mejorada",
   "Pequeños arreglos"
  ]
 }

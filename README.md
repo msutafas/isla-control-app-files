@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.7.0** (175 MB)
+**Versión más reciente · newest version: 9.8.0** (175 MB)
 
-- Nuevo bosque: la Caldera de Taburiente
-- Las fiestas ya no tapan el paso
+- Nuevo: sigue el rastro de huellas
+- La Caldera, mejorada
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.7.0` · the pieces are on the branch `v9.7.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.8.0` · the pieces are on the branch `v9.8.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.7.0.apk.p* > IslaControl-v9.7.0.apk
-sha256sum IslaControl-v9.7.0.apk
+cat IslaControl-v9.8.0.apk.p* > IslaControl-v9.8.0.apk
+sha256sum IslaControl-v9.8.0.apk
 ```
 
-sha256: `d35f7a7e0b7948c65293e5f37146c83a07e0a4eb4f386eb0bb0f91d6b9869350`
+sha256: `7edbe23e0ee4099bb18336624728ca9173cca539944f45bc132afd4bf5a1ad8f`
