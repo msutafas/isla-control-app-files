@@ -1,24 +1,24 @@
 {
- "version": "9.9.0",
- "bytes": 175158904,
- "sha256": "37a0229016998c7f238bc78ccd9780a63eada628d46fcb3e585831d6b1ea51c0",
+ "version": "9.10.0",
+ "bytes": 175163000,
+ "sha256": "49464c7166a3d3112bdd6eabf4311db256dcbe16d7dd65229e8cd96f6aacbe80",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.9.0/IslaControl-v9.9.0.apk.p01",
-  "v9.9.0/IslaControl-v9.9.0.apk.p02",
-  "v9.9.0/IslaControl-v9.9.0.apk.p03",
-  "v9.9.0/IslaControl-v9.9.0.apk.p04",
-  "v9.9.0/IslaControl-v9.9.0.apk.p05",
-  "v9.9.0/IslaControl-v9.9.0.apk.p06",
-  "v9.9.0/IslaControl-v9.9.0.apk.p07",
-  "v9.9.0/IslaControl-v9.9.0.apk.p08",
-  "v9.9.0/IslaControl-v9.9.0.apk.p09",
-  "v9.9.0/IslaControl-v9.9.0.apk.p10",
-  "v9.9.0/IslaControl-v9.9.0.apk.p11"
+  "v9.10.0/IslaControl-v9.10.0.apk.p01",
+  "v9.10.0/IslaControl-v9.10.0.apk.p02",
+  "v9.10.0/IslaControl-v9.10.0.apk.p03",
+  "v9.10.0/IslaControl-v9.10.0.apk.p04",
+  "v9.10.0/IslaControl-v9.10.0.apk.p05",
+  "v9.10.0/IslaControl-v9.10.0.apk.p06",
+  "v9.10.0/IslaControl-v9.10.0.apk.p07",
+  "v9.10.0/IslaControl-v9.10.0.apk.p08",
+  "v9.10.0/IslaControl-v9.10.0.apk.p09",
+  "v9.10.0/IslaControl-v9.10.0.apk.p10",
+  "v9.10.0/IslaControl-v9.10.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Molinos de Fuerteventura",
-  "Muele gofio cuando sopla el viento",
+  "El comerciante solo vende lo que sirve",
+  "Pistas más claras en el bosque",
   "Pequeños arreglos"
  ]
 }
