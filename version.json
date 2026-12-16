@@ -1,24 +1,24 @@
 {
- "version": "9.8.0",
+ "version": "9.8.1",
  "bytes": 175142124,
- "sha256": "7edbe23e0ee4099bb18336624728ca9173cca539944f45bc132afd4bf5a1ad8f",
+ "sha256": "6f61847ed029bfa98367d36d717e0bea4bff409b72ad85e04f4a08d8cdecfd71",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.8.0/IslaControl-v9.8.0.apk.p01",
-  "v9.8.0/IslaControl-v9.8.0.apk.p02",
-  "v9.8.0/IslaControl-v9.8.0.apk.p03",
-  "v9.8.0/IslaControl-v9.8.0.apk.p04",
-  "v9.8.0/IslaControl-v9.8.0.apk.p05",
-  "v9.8.0/IslaControl-v9.8.0.apk.p06",
-  "v9.8.0/IslaControl-v9.8.0.apk.p07",
-  "v9.8.0/IslaControl-v9.8.0.apk.p08",
-  "v9.8.0/IslaControl-v9.8.0.apk.p09",
-  "v9.8.0/IslaControl-v9.8.0.apk.p10",
-  "v9.8.0/IslaControl-v9.8.0.apk.p11"
+  "v9.8.1/IslaControl-v9.8.1.apk.p01",
+  "v9.8.1/IslaControl-v9.8.1.apk.p02",
+  "v9.8.1/IslaControl-v9.8.1.apk.p03",
+  "v9.8.1/IslaControl-v9.8.1.apk.p04",
+  "v9.8.1/IslaControl-v9.8.1.apk.p05",
+  "v9.8.1/IslaControl-v9.8.1.apk.p06",
+  "v9.8.1/IslaControl-v9.8.1.apk.p07",
+  "v9.8.1/IslaControl-v9.8.1.apk.p08",
+  "v9.8.1/IslaControl-v9.8.1.apk.p09",
+  "v9.8.1/IslaControl-v9.8.1.apk.p10",
+  "v9.8.1/IslaControl-v9.8.1.apk.p11"
  ],
  "notas": [
-  "Nuevo: sigue el rastro de huellas",
-  "La Caldera, mejorada",
+  "Los sucesos del bosque, mejor juntos",
+  "La colmena y la tea, arregladas",
   "Pequeños arreglos"
  ]
 }
