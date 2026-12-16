@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.8.3** (175 MB)
+**Versión más reciente · newest version: 9.9.0** (175 MB)
 
-- El principio del bosque, más claro
-- Avisos de noche y de fuego
-- Arreglos en el faro y la Caldera
+- Nuevo bosque: Molinos de Fuerteventura
+- Muele gofio cuando sopla el viento
+- Pequeños arreglos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.8.3` · the pieces are on the branch `v9.8.3`. Unidos en orden dan el
+Los trozos están en la rama `v9.9.0` · the pieces are on the branch `v9.9.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.8.3.apk.p* > IslaControl-v9.8.3.apk
-sha256sum IslaControl-v9.8.3.apk
+cat IslaControl-v9.9.0.apk.p* > IslaControl-v9.9.0.apk
+sha256sum IslaControl-v9.9.0.apk
 ```
 
-sha256: `83d5e3617f223085c5db344776a51452b262ffc742940c4798bebeff94ede12b`
+sha256: `37a0229016998c7f238bc78ccd9780a63eada628d46fcb3e585831d6b1ea51c0`
