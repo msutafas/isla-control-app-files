@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.12.0** (175 MB)
+**Versión más reciente · newest version: 9.13.0** (175 MB)
 
-- Jugar juntos, mejor
-- El helicóptero en todas las tablets
-- Pequeños arreglos
+- Ya puedes hacer ayudas para preguntas
+- Las misiones no se pierden
+- Sobres de cromos más justos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.12.0` · the pieces are on the branch `v9.12.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.13.0` · the pieces are on the branch `v9.13.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.12.0.apk.p* > IslaControl-v9.12.0.apk
-sha256sum IslaControl-v9.12.0.apk
+cat IslaControl-v9.13.0.apk.p* > IslaControl-v9.13.0.apk
+sha256sum IslaControl-v9.13.0.apk
 ```
 
-sha256: `9a0cba443b8bd8e31c2eeecaee100bdc19e36b78bc82a5d4a2df9c87f9cec2e7`
+sha256: `5656fc00e2927821c998a7de0a47174dd141493e43259f42a85fdbde9c7e85fa`
