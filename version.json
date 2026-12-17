@@ -1,24 +1,24 @@
 {
- "version": "9.11.0",
+ "version": "9.12.0",
  "bytes": 175163000,
- "sha256": "be2270b2dfed1597f7c36c97b235b2be29fd32c31559063bf41dc8b3adab3b95",
+ "sha256": "9a0cba443b8bd8e31c2eeecaee100bdc19e36b78bc82a5d4a2df9c87f9cec2e7",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.11.0/IslaControl-v9.11.0.apk.p01",
-  "v9.11.0/IslaControl-v9.11.0.apk.p02",
-  "v9.11.0/IslaControl-v9.11.0.apk.p03",
-  "v9.11.0/IslaControl-v9.11.0.apk.p04",
-  "v9.11.0/IslaControl-v9.11.0.apk.p05",
-  "v9.11.0/IslaControl-v9.11.0.apk.p06",
-  "v9.11.0/IslaControl-v9.11.0.apk.p07",
-  "v9.11.0/IslaControl-v9.11.0.apk.p08",
-  "v9.11.0/IslaControl-v9.11.0.apk.p09",
-  "v9.11.0/IslaControl-v9.11.0.apk.p10",
-  "v9.11.0/IslaControl-v9.11.0.apk.p11"
+  "v9.12.0/IslaControl-v9.12.0.apk.p01",
+  "v9.12.0/IslaControl-v9.12.0.apk.p02",
+  "v9.12.0/IslaControl-v9.12.0.apk.p03",
+  "v9.12.0/IslaControl-v9.12.0.apk.p04",
+  "v9.12.0/IslaControl-v9.12.0.apk.p05",
+  "v9.12.0/IslaControl-v9.12.0.apk.p06",
+  "v9.12.0/IslaControl-v9.12.0.apk.p07",
+  "v9.12.0/IslaControl-v9.12.0.apk.p08",
+  "v9.12.0/IslaControl-v9.12.0.apk.p09",
+  "v9.12.0/IslaControl-v9.12.0.apk.p10",
+  "v9.12.0/IslaControl-v9.12.0.apk.p11"
  ],
  "notas": [
-  "El final del bosque, más claro",
-  "Jugar juntos la noche 99",
+  "Jugar juntos, mejor",
+  "El helicóptero en todas las tablets",
   "Pequeños arreglos"
  ]
 }
