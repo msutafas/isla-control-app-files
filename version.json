@@ -1,24 +1,24 @@
 {
- "version": "9.10.0",
+ "version": "9.11.0",
  "bytes": 175163000,
- "sha256": "49464c7166a3d3112bdd6eabf4311db256dcbe16d7dd65229e8cd96f6aacbe80",
+ "sha256": "be2270b2dfed1597f7c36c97b235b2be29fd32c31559063bf41dc8b3adab3b95",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.10.0/IslaControl-v9.10.0.apk.p01",
-  "v9.10.0/IslaControl-v9.10.0.apk.p02",
-  "v9.10.0/IslaControl-v9.10.0.apk.p03",
-  "v9.10.0/IslaControl-v9.10.0.apk.p04",
-  "v9.10.0/IslaControl-v9.10.0.apk.p05",
-  "v9.10.0/IslaControl-v9.10.0.apk.p06",
-  "v9.10.0/IslaControl-v9.10.0.apk.p07",
-  "v9.10.0/IslaControl-v9.10.0.apk.p08",
-  "v9.10.0/IslaControl-v9.10.0.apk.p09",
-  "v9.10.0/IslaControl-v9.10.0.apk.p10",
-  "v9.10.0/IslaControl-v9.10.0.apk.p11"
+  "v9.11.0/IslaControl-v9.11.0.apk.p01",
+  "v9.11.0/IslaControl-v9.11.0.apk.p02",
+  "v9.11.0/IslaControl-v9.11.0.apk.p03",
+  "v9.11.0/IslaControl-v9.11.0.apk.p04",
+  "v9.11.0/IslaControl-v9.11.0.apk.p05",
+  "v9.11.0/IslaControl-v9.11.0.apk.p06",
+  "v9.11.0/IslaControl-v9.11.0.apk.p07",
+  "v9.11.0/IslaControl-v9.11.0.apk.p08",
+  "v9.11.0/IslaControl-v9.11.0.apk.p09",
+  "v9.11.0/IslaControl-v9.11.0.apk.p10",
+  "v9.11.0/IslaControl-v9.11.0.apk.p11"
  ],
  "notas": [
-  "El comerciante solo vende lo que sirve",
-  "Pistas más claras en el bosque",
+  "El final del bosque, más claro",
+  "Jugar juntos la noche 99",
   "Pequeños arreglos"
  ]
 }

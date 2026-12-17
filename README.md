@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.10.0** (175 MB)
+**Versión más reciente · newest version: 9.11.0** (175 MB)
 
-- El comerciante solo vende lo que sirve
-- Pistas más claras en el bosque
+- El final del bosque, más claro
+- Jugar juntos la noche 99
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.10.0` · the pieces are on the branch `v9.10.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.11.0` · the pieces are on the branch `v9.11.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.10.0.apk.p* > IslaControl-v9.10.0.apk
-sha256sum IslaControl-v9.10.0.apk
+cat IslaControl-v9.11.0.apk.p* > IslaControl-v9.11.0.apk
+sha256sum IslaControl-v9.11.0.apk
 ```
 
-sha256: `49464c7166a3d3112bdd6eabf4311db256dcbe16d7dd65229e8cd96f6aacbe80`
+sha256: `be2270b2dfed1597f7c36c97b235b2be29fd32c31559063bf41dc8b3adab3b95`
