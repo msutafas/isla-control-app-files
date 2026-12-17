@@ -1,24 +1,24 @@
 {
- "version": "9.13.0",
+ "version": "9.14.0",
  "bytes": 175167096,
- "sha256": "5656fc00e2927821c998a7de0a47174dd141493e43259f42a85fdbde9c7e85fa",
+ "sha256": "ce14f83307f3123cc02482f4e0ec46be1cf49bbe0f445f07f53fc4824d265679",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.13.0/IslaControl-v9.13.0.apk.p01",
-  "v9.13.0/IslaControl-v9.13.0.apk.p02",
-  "v9.13.0/IslaControl-v9.13.0.apk.p03",
-  "v9.13.0/IslaControl-v9.13.0.apk.p04",
-  "v9.13.0/IslaControl-v9.13.0.apk.p05",
-  "v9.13.0/IslaControl-v9.13.0.apk.p06",
-  "v9.13.0/IslaControl-v9.13.0.apk.p07",
-  "v9.13.0/IslaControl-v9.13.0.apk.p08",
-  "v9.13.0/IslaControl-v9.13.0.apk.p09",
-  "v9.13.0/IslaControl-v9.13.0.apk.p10",
-  "v9.13.0/IslaControl-v9.13.0.apk.p11"
+  "v9.14.0/IslaControl-v9.14.0.apk.p01",
+  "v9.14.0/IslaControl-v9.14.0.apk.p02",
+  "v9.14.0/IslaControl-v9.14.0.apk.p03",
+  "v9.14.0/IslaControl-v9.14.0.apk.p04",
+  "v9.14.0/IslaControl-v9.14.0.apk.p05",
+  "v9.14.0/IslaControl-v9.14.0.apk.p06",
+  "v9.14.0/IslaControl-v9.14.0.apk.p07",
+  "v9.14.0/IslaControl-v9.14.0.apk.p08",
+  "v9.14.0/IslaControl-v9.14.0.apk.p09",
+  "v9.14.0/IslaControl-v9.14.0.apk.p10",
+  "v9.14.0/IslaControl-v9.14.0.apk.p11"
  ],
  "notas": [
-  "Ya puedes hacer ayudas para preguntas",
-  "Las misiones no se pierden",
-  "Sobres de cromos más justos"
+  "La historia se lee bien",
+  "Pico te guía mejor al empezar",
+  "Pequeños arreglos"
  ]
 }
