@@ -1,24 +1,24 @@
 {
- "version": "9.16.0",
- "bytes": 175171192,
- "sha256": "6d027b21f93ff7b9d4bcd645a37e6946ade08d9ae9bc060f50d459d9f7149a34",
+ "version": "9.17.0",
+ "bytes": 175191870,
+ "sha256": "87c588367d587b77754b572b25eed72cf1720c9b850bbfdae30977bcb13905bb",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.16.0/IslaControl-v9.16.0.apk.p01",
-  "v9.16.0/IslaControl-v9.16.0.apk.p02",
-  "v9.16.0/IslaControl-v9.16.0.apk.p03",
-  "v9.16.0/IslaControl-v9.16.0.apk.p04",
-  "v9.16.0/IslaControl-v9.16.0.apk.p05",
-  "v9.16.0/IslaControl-v9.16.0.apk.p06",
-  "v9.16.0/IslaControl-v9.16.0.apk.p07",
-  "v9.16.0/IslaControl-v9.16.0.apk.p08",
-  "v9.16.0/IslaControl-v9.16.0.apk.p09",
-  "v9.16.0/IslaControl-v9.16.0.apk.p10",
-  "v9.16.0/IslaControl-v9.16.0.apk.p11"
+  "v9.17.0/IslaControl-v9.17.0.apk.p01",
+  "v9.17.0/IslaControl-v9.17.0.apk.p02",
+  "v9.17.0/IslaControl-v9.17.0.apk.p03",
+  "v9.17.0/IslaControl-v9.17.0.apk.p04",
+  "v9.17.0/IslaControl-v9.17.0.apk.p05",
+  "v9.17.0/IslaControl-v9.17.0.apk.p06",
+  "v9.17.0/IslaControl-v9.17.0.apk.p07",
+  "v9.17.0/IslaControl-v9.17.0.apk.p08",
+  "v9.17.0/IslaControl-v9.17.0.apk.p09",
+  "v9.17.0/IslaControl-v9.17.0.apk.p10",
+  "v9.17.0/IslaControl-v9.17.0.apk.p11"
  ],
  "notas": [
-  "Muros que protegen de verdad",
-  "Obby: puertas y plataformas",
+  "Bosque nuevo: Salinas de Janubio",
+  "Sal + pescado = sancocho",
   "Pequeños arreglos"
  ]
 }

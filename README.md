@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.16.0** (175 MB)
+**Versión más reciente · newest version: 9.17.0** (175 MB)
 
-- Muros que protegen de verdad
-- Obby: puertas y plataformas
+- Bosque nuevo: Salinas de Janubio
+- Sal + pescado = sancocho
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.16.0` · the pieces are on the branch `v9.16.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.17.0` · the pieces are on the branch `v9.17.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.16.0.apk.p* > IslaControl-v9.16.0.apk
-sha256sum IslaControl-v9.16.0.apk
+cat IslaControl-v9.17.0.apk.p* > IslaControl-v9.17.0.apk
+sha256sum IslaControl-v9.17.0.apk
 ```
 
-sha256: `6d027b21f93ff7b9d4bcd645a37e6946ade08d9ae9bc060f50d459d9f7149a34`
+sha256: `87c588367d587b77754b572b25eed72cf1720c9b850bbfdae30977bcb13905bb`
