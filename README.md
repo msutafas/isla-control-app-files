@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.20.0** (175 MB)
+**Versión más reciente · newest version: 9.21.0** (175 MB)
 
-- Pesca: la estrella se gana sabiendo
-- Defensa: aviso del Rey Cangrejo
+- Tesoro: 5 minutos y cofres contados
+- Misterio y Tablas, más claros
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.20.0` · the pieces are on the branch `v9.20.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.21.0` · the pieces are on the branch `v9.21.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.20.0.apk.p* > IslaControl-v9.20.0.apk
-sha256sum IslaControl-v9.20.0.apk
+cat IslaControl-v9.21.0.apk.p* > IslaControl-v9.21.0.apk
+sha256sum IslaControl-v9.21.0.apk
 ```
 
-sha256: `36bb797bbed062a197abf98b74de2f917bf3043c5da21f7c032a7a5894b36e59`
+sha256: `fadd8cdc516054592dd87f8a526de49593ca7bcb0cb8a8c709b4f4afeef007e8`

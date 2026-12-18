@@ -1,24 +1,24 @@
 {
- "version": "9.20.0",
+ "version": "9.21.0",
  "bytes": 175191870,
- "sha256": "36bb797bbed062a197abf98b74de2f917bf3043c5da21f7c032a7a5894b36e59",
+ "sha256": "fadd8cdc516054592dd87f8a526de49593ca7bcb0cb8a8c709b4f4afeef007e8",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.20.0/IslaControl-v9.20.0.apk.p01",
-  "v9.20.0/IslaControl-v9.20.0.apk.p02",
-  "v9.20.0/IslaControl-v9.20.0.apk.p03",
-  "v9.20.0/IslaControl-v9.20.0.apk.p04",
-  "v9.20.0/IslaControl-v9.20.0.apk.p05",
-  "v9.20.0/IslaControl-v9.20.0.apk.p06",
-  "v9.20.0/IslaControl-v9.20.0.apk.p07",
-  "v9.20.0/IslaControl-v9.20.0.apk.p08",
-  "v9.20.0/IslaControl-v9.20.0.apk.p09",
-  "v9.20.0/IslaControl-v9.20.0.apk.p10",
-  "v9.20.0/IslaControl-v9.20.0.apk.p11"
+  "v9.21.0/IslaControl-v9.21.0.apk.p01",
+  "v9.21.0/IslaControl-v9.21.0.apk.p02",
+  "v9.21.0/IslaControl-v9.21.0.apk.p03",
+  "v9.21.0/IslaControl-v9.21.0.apk.p04",
+  "v9.21.0/IslaControl-v9.21.0.apk.p05",
+  "v9.21.0/IslaControl-v9.21.0.apk.p06",
+  "v9.21.0/IslaControl-v9.21.0.apk.p07",
+  "v9.21.0/IslaControl-v9.21.0.apk.p08",
+  "v9.21.0/IslaControl-v9.21.0.apk.p09",
+  "v9.21.0/IslaControl-v9.21.0.apk.p10",
+  "v9.21.0/IslaControl-v9.21.0.apk.p11"
  ],
  "notas": [
-  "Pesca: la estrella se gana sabiendo",
-  "Defensa: aviso del Rey Cangrejo",
+  "Tesoro: 5 minutos y cofres contados",
+  "Misterio y Tablas, más claros",
   "Pequeños arreglos"
  ]
 }
