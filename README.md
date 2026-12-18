@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.18.0** (175 MB)
+**Versión más reciente · newest version: 9.19.0** (175 MB)
 
-- Mi Pueblo: las calles cuentan
-- Primeras noches del bosque, mejor
+- Heladería: te llevas los ingredientes
+- Pistas y consejos más claros
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.18.0` · the pieces are on the branch `v9.18.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.19.0` · the pieces are on the branch `v9.19.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.18.0.apk.p* > IslaControl-v9.18.0.apk
-sha256sum IslaControl-v9.18.0.apk
+cat IslaControl-v9.19.0.apk.p* > IslaControl-v9.19.0.apk
+sha256sum IslaControl-v9.19.0.apk
 ```
 
-sha256: `c8a039ad39618ccadb1fbfe97a4c0a4a880b40a61df6f61c0c02a0750877aeee`
+sha256: `74dd7ec86d5892eb0b644fd7f2c109900576e0c802938de34b329ad7aec9cdcf`

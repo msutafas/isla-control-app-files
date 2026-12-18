@@ -1,24 +1,24 @@
 {
- "version": "9.18.0",
+ "version": "9.19.0",
  "bytes": 175191870,
- "sha256": "c8a039ad39618ccadb1fbfe97a4c0a4a880b40a61df6f61c0c02a0750877aeee",
+ "sha256": "74dd7ec86d5892eb0b644fd7f2c109900576e0c802938de34b329ad7aec9cdcf",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.18.0/IslaControl-v9.18.0.apk.p01",
-  "v9.18.0/IslaControl-v9.18.0.apk.p02",
-  "v9.18.0/IslaControl-v9.18.0.apk.p03",
-  "v9.18.0/IslaControl-v9.18.0.apk.p04",
-  "v9.18.0/IslaControl-v9.18.0.apk.p05",
-  "v9.18.0/IslaControl-v9.18.0.apk.p06",
-  "v9.18.0/IslaControl-v9.18.0.apk.p07",
-  "v9.18.0/IslaControl-v9.18.0.apk.p08",
-  "v9.18.0/IslaControl-v9.18.0.apk.p09",
-  "v9.18.0/IslaControl-v9.18.0.apk.p10",
-  "v9.18.0/IslaControl-v9.18.0.apk.p11"
+  "v9.19.0/IslaControl-v9.19.0.apk.p01",
+  "v9.19.0/IslaControl-v9.19.0.apk.p02",
+  "v9.19.0/IslaControl-v9.19.0.apk.p03",
+  "v9.19.0/IslaControl-v9.19.0.apk.p04",
+  "v9.19.0/IslaControl-v9.19.0.apk.p05",
+  "v9.19.0/IslaControl-v9.19.0.apk.p06",
+  "v9.19.0/IslaControl-v9.19.0.apk.p07",
+  "v9.19.0/IslaControl-v9.19.0.apk.p08",
+  "v9.19.0/IslaControl-v9.19.0.apk.p09",
+  "v9.19.0/IslaControl-v9.19.0.apk.p10",
+  "v9.19.0/IslaControl-v9.19.0.apk.p11"
  ],
  "notas": [
-  "Mi Pueblo: las calles cuentan",
-  "Primeras noches del bosque, mejor",
+  "Heladería: te llevas los ingredientes",
+  "Pistas y consejos más claros",
   "Pequeños arreglos"
  ]
 }
