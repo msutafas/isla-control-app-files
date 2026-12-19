@@ -1,24 +1,24 @@
 {
- "version": "9.21.0",
+ "version": "9.22.0",
  "bytes": 175191870,
- "sha256": "fadd8cdc516054592dd87f8a526de49593ca7bcb0cb8a8c709b4f4afeef007e8",
+ "sha256": "b612575b7df52ee4631eaa89789edaee05a34c0f7f323e035731c569d6d695f5",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.21.0/IslaControl-v9.21.0.apk.p01",
-  "v9.21.0/IslaControl-v9.21.0.apk.p02",
-  "v9.21.0/IslaControl-v9.21.0.apk.p03",
-  "v9.21.0/IslaControl-v9.21.0.apk.p04",
-  "v9.21.0/IslaControl-v9.21.0.apk.p05",
-  "v9.21.0/IslaControl-v9.21.0.apk.p06",
-  "v9.21.0/IslaControl-v9.21.0.apk.p07",
-  "v9.21.0/IslaControl-v9.21.0.apk.p08",
-  "v9.21.0/IslaControl-v9.21.0.apk.p09",
-  "v9.21.0/IslaControl-v9.21.0.apk.p10",
-  "v9.21.0/IslaControl-v9.21.0.apk.p11"
+  "v9.22.0/IslaControl-v9.22.0.apk.p01",
+  "v9.22.0/IslaControl-v9.22.0.apk.p02",
+  "v9.22.0/IslaControl-v9.22.0.apk.p03",
+  "v9.22.0/IslaControl-v9.22.0.apk.p04",
+  "v9.22.0/IslaControl-v9.22.0.apk.p05",
+  "v9.22.0/IslaControl-v9.22.0.apk.p06",
+  "v9.22.0/IslaControl-v9.22.0.apk.p07",
+  "v9.22.0/IslaControl-v9.22.0.apk.p08",
+  "v9.22.0/IslaControl-v9.22.0.apk.p09",
+  "v9.22.0/IslaControl-v9.22.0.apk.p10",
+  "v9.22.0/IslaControl-v9.22.0.apk.p11"
  ],
  "notas": [
-  "Tesoro: 5 minutos y cofres contados",
-  "Misterio y Tablas, más claros",
+  "Vela, vuelo y salto, más claros",
+  "Avisos de tiempo y contadores",
   "Pequeños arreglos"
  ]
 }

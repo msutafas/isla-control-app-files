@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.21.0** (175 MB)
+**Versión más reciente · newest version: 9.22.0** (175 MB)
 
-- Tesoro: 5 minutos y cofres contados
-- Misterio y Tablas, más claros
+- Vela, vuelo y salto, más claros
+- Avisos de tiempo y contadores
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.21.0` · the pieces are on the branch `v9.21.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.22.0` · the pieces are on the branch `v9.22.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.21.0.apk.p* > IslaControl-v9.21.0.apk
-sha256sum IslaControl-v9.21.0.apk
+cat IslaControl-v9.22.0.apk.p* > IslaControl-v9.22.0.apk
+sha256sum IslaControl-v9.22.0.apk
 ```
 
-sha256: `fadd8cdc516054592dd87f8a526de49593ca7bcb0cb8a8c709b4f4afeef007e8`
+sha256: `b612575b7df52ee4631eaa89789edaee05a34c0f7f323e035731c569d6d695f5`
