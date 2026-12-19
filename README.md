@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.24.0** (175 MB)
+**Versión más reciente · newest version: 9.25.0** (175 MB)
 
-- Premios que se ganan sabiendo
-- La mina guarda tus minutos
-- Pequeños arreglos
+- Nuevo bosque: Bancales de Hermigua (La Gomera).
+- Arregla muros de piedra y los bancales dan papas.
+- Tras la lluvia, ¡el doble de papas!
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.24.0` · the pieces are on the branch `v9.24.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.25.0` · the pieces are on the branch `v9.25.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.24.0.apk.p* > IslaControl-v9.24.0.apk
-sha256sum IslaControl-v9.24.0.apk
+cat IslaControl-v9.25.0.apk.p* > IslaControl-v9.25.0.apk
+sha256sum IslaControl-v9.25.0.apk
 ```
 
-sha256: `9414088bfcade907a003ccfd751204193a18fd8a9d89b702a24600c56762d6d2`
+sha256: `07cd524996f94b279ccf187ad41cf7ad703f9b0b9671ae991ccc730a0416062c`
