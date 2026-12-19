@@ -1,24 +1,24 @@
 {
- "version": "9.27.0",
+ "version": "9.28.0",
  "bytes": 175233424,
- "sha256": "2a31a18acbb72ccd10ecfaffbf4ce1a5b2ceacc12b985bfbe0b5ad0ff8c7f925",
+ "sha256": "445d12e761cb937ea6dea8f24368f785b2ad4a0dc69c6607e109b8c44dc8fbde",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.27.0/IslaControl-v9.27.0.apk.p01",
-  "v9.27.0/IslaControl-v9.27.0.apk.p02",
-  "v9.27.0/IslaControl-v9.27.0.apk.p03",
-  "v9.27.0/IslaControl-v9.27.0.apk.p04",
-  "v9.27.0/IslaControl-v9.27.0.apk.p05",
-  "v9.27.0/IslaControl-v9.27.0.apk.p06",
-  "v9.27.0/IslaControl-v9.27.0.apk.p07",
-  "v9.27.0/IslaControl-v9.27.0.apk.p08",
-  "v9.27.0/IslaControl-v9.27.0.apk.p09",
-  "v9.27.0/IslaControl-v9.27.0.apk.p10",
-  "v9.27.0/IslaControl-v9.27.0.apk.p11"
+  "v9.28.0/IslaControl-v9.28.0.apk.p01",
+  "v9.28.0/IslaControl-v9.28.0.apk.p02",
+  "v9.28.0/IslaControl-v9.28.0.apk.p03",
+  "v9.28.0/IslaControl-v9.28.0.apk.p04",
+  "v9.28.0/IslaControl-v9.28.0.apk.p05",
+  "v9.28.0/IslaControl-v9.28.0.apk.p06",
+  "v9.28.0/IslaControl-v9.28.0.apk.p07",
+  "v9.28.0/IslaControl-v9.28.0.apk.p08",
+  "v9.28.0/IslaControl-v9.28.0.apk.p09",
+  "v9.28.0/IslaControl-v9.28.0.apk.p10",
+  "v9.28.0/IslaControl-v9.28.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Plataneras de La Palma.",
-  "Riega 3 días y corta la piña de plátanos.",
+  "Telescopio y estantería más justos.",
+  "Los botones responden al primer toque.",
   "Mejoras y arreglos."
  ]
 }
