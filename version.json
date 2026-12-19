@@ -1,24 +1,24 @@
 {
- "version": "9.22.0",
+ "version": "9.23.0",
  "bytes": 175191870,
- "sha256": "b612575b7df52ee4631eaa89789edaee05a34c0f7f323e035731c569d6d695f5",
+ "sha256": "8d05c8806b8386a6b9955c600490511f513fe4ee8da530b8061bbe6622686b77",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.22.0/IslaControl-v9.22.0.apk.p01",
-  "v9.22.0/IslaControl-v9.22.0.apk.p02",
-  "v9.22.0/IslaControl-v9.22.0.apk.p03",
-  "v9.22.0/IslaControl-v9.22.0.apk.p04",
-  "v9.22.0/IslaControl-v9.22.0.apk.p05",
-  "v9.22.0/IslaControl-v9.22.0.apk.p06",
-  "v9.22.0/IslaControl-v9.22.0.apk.p07",
-  "v9.22.0/IslaControl-v9.22.0.apk.p08",
-  "v9.22.0/IslaControl-v9.22.0.apk.p09",
-  "v9.22.0/IslaControl-v9.22.0.apk.p10",
-  "v9.22.0/IslaControl-v9.22.0.apk.p11"
+  "v9.23.0/IslaControl-v9.23.0.apk.p01",
+  "v9.23.0/IslaControl-v9.23.0.apk.p02",
+  "v9.23.0/IslaControl-v9.23.0.apk.p03",
+  "v9.23.0/IslaControl-v9.23.0.apk.p04",
+  "v9.23.0/IslaControl-v9.23.0.apk.p05",
+  "v9.23.0/IslaControl-v9.23.0.apk.p06",
+  "v9.23.0/IslaControl-v9.23.0.apk.p07",
+  "v9.23.0/IslaControl-v9.23.0.apk.p08",
+  "v9.23.0/IslaControl-v9.23.0.apk.p09",
+  "v9.23.0/IslaControl-v9.23.0.apk.p10",
+  "v9.23.0/IslaControl-v9.23.0.apk.p11"
  ],
  "notas": [
-  "Vela, vuelo y salto, más claros",
-  "Avisos de tiempo y contadores",
+  "Huerto: el reto se gana sabiendo",
+  "Agua, Alerta y Mercadillo, más claros",
   "Pequeños arreglos"
  ]
 }
