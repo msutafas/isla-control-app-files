@@ -1,24 +1,24 @@
 {
- "version": "9.25.0",
- "bytes": 175212548,
- "sha256": "07cd524996f94b279ccf187ad41cf7ad703f9b0b9671ae991ccc730a0416062c",
+ "version": "9.26.0",
+ "bytes": 175216644,
+ "sha256": "af0f536c1eec60e6bf09ff14f7d4f3de294ac2a86868d4900bee42ea10ae9bdf",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.25.0/IslaControl-v9.25.0.apk.p01",
-  "v9.25.0/IslaControl-v9.25.0.apk.p02",
-  "v9.25.0/IslaControl-v9.25.0.apk.p03",
-  "v9.25.0/IslaControl-v9.25.0.apk.p04",
-  "v9.25.0/IslaControl-v9.25.0.apk.p05",
-  "v9.25.0/IslaControl-v9.25.0.apk.p06",
-  "v9.25.0/IslaControl-v9.25.0.apk.p07",
-  "v9.25.0/IslaControl-v9.25.0.apk.p08",
-  "v9.25.0/IslaControl-v9.25.0.apk.p09",
-  "v9.25.0/IslaControl-v9.25.0.apk.p10",
-  "v9.25.0/IslaControl-v9.25.0.apk.p11"
+  "v9.26.0/IslaControl-v9.26.0.apk.p01",
+  "v9.26.0/IslaControl-v9.26.0.apk.p02",
+  "v9.26.0/IslaControl-v9.26.0.apk.p03",
+  "v9.26.0/IslaControl-v9.26.0.apk.p04",
+  "v9.26.0/IslaControl-v9.26.0.apk.p05",
+  "v9.26.0/IslaControl-v9.26.0.apk.p06",
+  "v9.26.0/IslaControl-v9.26.0.apk.p07",
+  "v9.26.0/IslaControl-v9.26.0.apk.p08",
+  "v9.26.0/IslaControl-v9.26.0.apk.p09",
+  "v9.26.0/IslaControl-v9.26.0.apk.p10",
+  "v9.26.0/IslaControl-v9.26.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Bancales de Hermigua (La Gomera).",
-  "Arregla muros de piedra y los bancales dan papas.",
-  "Tras la lluvia, ¡el doble de papas!"
+  "Salas de enigmas más justas.",
+  "Arreglos en la casa, la isla y el inicio.",
+  "Mejoras en el entrenamiento del día."
  ]
 }
