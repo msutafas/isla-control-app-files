@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.23.0** (175 MB)
+**Versión más reciente · newest version: 9.24.0** (175 MB)
 
-- Huerto: el reto se gana sabiendo
-- Agua, Alerta y Mercadillo, más claros
+- Premios que se ganan sabiendo
+- La mina guarda tus minutos
 - Pequeños arreglos
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.23.0` · the pieces are on the branch `v9.23.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.24.0` · the pieces are on the branch `v9.24.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.23.0.apk.p* > IslaControl-v9.23.0.apk
-sha256sum IslaControl-v9.23.0.apk
+cat IslaControl-v9.24.0.apk.p* > IslaControl-v9.24.0.apk
+sha256sum IslaControl-v9.24.0.apk
 ```
 
-sha256: `8d05c8806b8386a6b9955c600490511f513fe4ee8da530b8061bbe6622686b77`
+sha256: `9414088bfcade907a003ccfd751204193a18fd8a9d89b702a24600c56762d6d2`

@@ -1,24 +1,24 @@
 {
- "version": "9.23.0",
+ "version": "9.24.0",
  "bytes": 175191870,
- "sha256": "8d05c8806b8386a6b9955c600490511f513fe4ee8da530b8061bbe6622686b77",
+ "sha256": "9414088bfcade907a003ccfd751204193a18fd8a9d89b702a24600c56762d6d2",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.23.0/IslaControl-v9.23.0.apk.p01",
-  "v9.23.0/IslaControl-v9.23.0.apk.p02",
-  "v9.23.0/IslaControl-v9.23.0.apk.p03",
-  "v9.23.0/IslaControl-v9.23.0.apk.p04",
-  "v9.23.0/IslaControl-v9.23.0.apk.p05",
-  "v9.23.0/IslaControl-v9.23.0.apk.p06",
-  "v9.23.0/IslaControl-v9.23.0.apk.p07",
-  "v9.23.0/IslaControl-v9.23.0.apk.p08",
-  "v9.23.0/IslaControl-v9.23.0.apk.p09",
-  "v9.23.0/IslaControl-v9.23.0.apk.p10",
-  "v9.23.0/IslaControl-v9.23.0.apk.p11"
+  "v9.24.0/IslaControl-v9.24.0.apk.p01",
+  "v9.24.0/IslaControl-v9.24.0.apk.p02",
+  "v9.24.0/IslaControl-v9.24.0.apk.p03",
+  "v9.24.0/IslaControl-v9.24.0.apk.p04",
+  "v9.24.0/IslaControl-v9.24.0.apk.p05",
+  "v9.24.0/IslaControl-v9.24.0.apk.p06",
+  "v9.24.0/IslaControl-v9.24.0.apk.p07",
+  "v9.24.0/IslaControl-v9.24.0.apk.p08",
+  "v9.24.0/IslaControl-v9.24.0.apk.p09",
+  "v9.24.0/IslaControl-v9.24.0.apk.p10",
+  "v9.24.0/IslaControl-v9.24.0.apk.p11"
  ],
  "notas": [
-  "Huerto: el reto se gana sabiendo",
-  "Agua, Alerta y Mercadillo, más claros",
+  "Premios que se ganan sabiendo",
+  "La mina guarda tus minutos",
   "Pequeños arreglos"
  ]
 }
