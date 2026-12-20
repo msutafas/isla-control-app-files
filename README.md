@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.28.0** (175 MB)
+**Versión más reciente · newest version: 9.29.0** (175 MB)
 
-- Telescopio y estantería más justos.
-- Los botones responden al primer toque.
+- Nuevo bosque: La Graciosa.
+- Con marea baja, coge lapas en los charcos.
 - Mejoras y arreglos.
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.28.0` · the pieces are on the branch `v9.28.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.29.0` · the pieces are on the branch `v9.29.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.28.0.apk.p* > IslaControl-v9.28.0.apk
-sha256sum IslaControl-v9.28.0.apk
+cat IslaControl-v9.29.0.apk.p* > IslaControl-v9.29.0.apk
+sha256sum IslaControl-v9.29.0.apk
 ```
 
-sha256: `445d12e761cb937ea6dea8f24368f785b2ad4a0dc69c6607e109b8c44dc8fbde`
+sha256: `1401a59b6ca5fec47fbb71a348f547a1e53b1d261c30bfa73ce4bf9e91b44ff7`
