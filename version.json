@@ -1,24 +1,24 @@
 {
- "version": "9.29.0",
- "bytes": 175245712,
- "sha256": "1401a59b6ca5fec47fbb71a348f547a1e53b1d261c30bfa73ce4bf9e91b44ff7",
+ "version": "9.30.0",
+ "bytes": 175249808,
+ "sha256": "199631a03c2405132bf2f49e5462093a1e5375b42e64adbf63d5be85855852ad",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.29.0/IslaControl-v9.29.0.apk.p01",
-  "v9.29.0/IslaControl-v9.29.0.apk.p02",
-  "v9.29.0/IslaControl-v9.29.0.apk.p03",
-  "v9.29.0/IslaControl-v9.29.0.apk.p04",
-  "v9.29.0/IslaControl-v9.29.0.apk.p05",
-  "v9.29.0/IslaControl-v9.29.0.apk.p06",
-  "v9.29.0/IslaControl-v9.29.0.apk.p07",
-  "v9.29.0/IslaControl-v9.29.0.apk.p08",
-  "v9.29.0/IslaControl-v9.29.0.apk.p09",
-  "v9.29.0/IslaControl-v9.29.0.apk.p10",
-  "v9.29.0/IslaControl-v9.29.0.apk.p11"
+  "v9.30.0/IslaControl-v9.30.0.apk.p01",
+  "v9.30.0/IslaControl-v9.30.0.apk.p02",
+  "v9.30.0/IslaControl-v9.30.0.apk.p03",
+  "v9.30.0/IslaControl-v9.30.0.apk.p04",
+  "v9.30.0/IslaControl-v9.30.0.apk.p05",
+  "v9.30.0/IslaControl-v9.30.0.apk.p06",
+  "v9.30.0/IslaControl-v9.30.0.apk.p07",
+  "v9.30.0/IslaControl-v9.30.0.apk.p08",
+  "v9.30.0/IslaControl-v9.30.0.apk.p09",
+  "v9.30.0/IslaControl-v9.30.0.apk.p10",
+  "v9.30.0/IslaControl-v9.30.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: La Graciosa.",
-  "Con marea baja, coge lapas en los charcos.",
+  "Eventos del bosque más justos.",
+  "La cabaña y la cueva, sin dobles toques.",
   "Mejoras y arreglos."
  ]
 }
