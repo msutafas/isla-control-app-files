@@ -1,24 +1,24 @@
 {
- "version": "9.31.0",
- "bytes": 175249808,
- "sha256": "7ea280081ee35b26a2595e082d2e9dcde5159b200108cfae9e26d77060d0e8c4",
+ "version": "9.32.0",
+ "bytes": 175253904,
+ "sha256": "55def339961c138cc265b5365b027c31fcc142329f39684f43b56f61fe96dc25",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.31.0/IslaControl-v9.31.0.apk.p01",
-  "v9.31.0/IslaControl-v9.31.0.apk.p02",
-  "v9.31.0/IslaControl-v9.31.0.apk.p03",
-  "v9.31.0/IslaControl-v9.31.0.apk.p04",
-  "v9.31.0/IslaControl-v9.31.0.apk.p05",
-  "v9.31.0/IslaControl-v9.31.0.apk.p06",
-  "v9.31.0/IslaControl-v9.31.0.apk.p07",
-  "v9.31.0/IslaControl-v9.31.0.apk.p08",
-  "v9.31.0/IslaControl-v9.31.0.apk.p09",
-  "v9.31.0/IslaControl-v9.31.0.apk.p10",
-  "v9.31.0/IslaControl-v9.31.0.apk.p11"
+  "v9.32.0/IslaControl-v9.32.0.apk.p01",
+  "v9.32.0/IslaControl-v9.32.0.apk.p02",
+  "v9.32.0/IslaControl-v9.32.0.apk.p03",
+  "v9.32.0/IslaControl-v9.32.0.apk.p04",
+  "v9.32.0/IslaControl-v9.32.0.apk.p05",
+  "v9.32.0/IslaControl-v9.32.0.apk.p06",
+  "v9.32.0/IslaControl-v9.32.0.apk.p07",
+  "v9.32.0/IslaControl-v9.32.0.apk.p08",
+  "v9.32.0/IslaControl-v9.32.0.apk.p09",
+  "v9.32.0/IslaControl-v9.32.0.apk.p10",
+  "v9.32.0/IslaControl-v9.32.0.apk.p11"
  ],
  "notas": [
-  "Tres salas de enigmas nuevas.",
-  "Dos casos nuevos en el Misterio del Faro.",
+  "Combates de la arena más justos.",
+  "Diez adivinanzas nuevas.",
   "Mejoras y arreglos."
  ]
 }
