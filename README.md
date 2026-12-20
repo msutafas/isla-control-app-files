@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.30.0** (175 MB)
+**Versión más reciente · newest version: 9.31.0** (175 MB)
 
-- Eventos del bosque más justos.
-- La cabaña y la cueva, sin dobles toques.
+- Tres salas de enigmas nuevas.
+- Dos casos nuevos en el Misterio del Faro.
 - Mejoras y arreglos.
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.30.0` · the pieces are on the branch `v9.30.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.31.0` · the pieces are on the branch `v9.31.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.30.0.apk.p* > IslaControl-v9.30.0.apk
-sha256sum IslaControl-v9.30.0.apk
+cat IslaControl-v9.31.0.apk.p* > IslaControl-v9.31.0.apk
+sha256sum IslaControl-v9.31.0.apk
 ```
 
-sha256: `199631a03c2405132bf2f49e5462093a1e5375b42e64adbf63d5be85855852ad`
+sha256: `7ea280081ee35b26a2595e082d2e9dcde5159b200108cfae9e26d77060d0e8c4`
