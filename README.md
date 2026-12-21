@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.37.0** (175 MB)
+**Versión más reciente · newest version: 9.38.0** (175 MB)
 
-- Dos salas de escape nuevas
-- La galería del agua y el taller
-- Nombres de objetos en una línea
+- Las cuentas siguen a la vista
+- Resta: el 1 junto al de abajo
+- Pista solo cuando ayuda
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.37.0` · the pieces are on the branch `v9.37.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.38.0` · the pieces are on the branch `v9.38.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.37.0.apk.p* > IslaControl-v9.37.0.apk
-sha256sum IslaControl-v9.37.0.apk
+cat IslaControl-v9.38.0.apk.p* > IslaControl-v9.38.0.apk
+sha256sum IslaControl-v9.38.0.apk
 ```
 
-sha256: `91083b07cda1065557038163ab582f2288a0d1cbdd72a3c7a23fa61ed8b99cba`
+sha256: `f0b79f974cdd47fda3ffb66fa974eb5302122817de6b00f245c07aa8fe28694f`
