@@ -1,24 +1,24 @@
 {
- "version": "9.36.0",
+ "version": "9.37.0",
  "bytes": 175286672,
- "sha256": "637ab3def34d3d025cd690cbf233499f2b86361604ee4a6d41fbbb01f004f2dd",
+ "sha256": "91083b07cda1065557038163ab582f2288a0d1cbdd72a3c7a23fa61ed8b99cba",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.36.0/IslaControl-v9.36.0.apk.p01",
-  "v9.36.0/IslaControl-v9.36.0.apk.p02",
-  "v9.36.0/IslaControl-v9.36.0.apk.p03",
-  "v9.36.0/IslaControl-v9.36.0.apk.p04",
-  "v9.36.0/IslaControl-v9.36.0.apk.p05",
-  "v9.36.0/IslaControl-v9.36.0.apk.p06",
-  "v9.36.0/IslaControl-v9.36.0.apk.p07",
-  "v9.36.0/IslaControl-v9.36.0.apk.p08",
-  "v9.36.0/IslaControl-v9.36.0.apk.p09",
-  "v9.36.0/IslaControl-v9.36.0.apk.p10",
-  "v9.36.0/IslaControl-v9.36.0.apk.p11"
+  "v9.37.0/IslaControl-v9.37.0.apk.p01",
+  "v9.37.0/IslaControl-v9.37.0.apk.p02",
+  "v9.37.0/IslaControl-v9.37.0.apk.p03",
+  "v9.37.0/IslaControl-v9.37.0.apk.p04",
+  "v9.37.0/IslaControl-v9.37.0.apk.p05",
+  "v9.37.0/IslaControl-v9.37.0.apk.p06",
+  "v9.37.0/IslaControl-v9.37.0.apk.p07",
+  "v9.37.0/IslaControl-v9.37.0.apk.p08",
+  "v9.37.0/IslaControl-v9.37.0.apk.p09",
+  "v9.37.0/IslaControl-v9.37.0.apk.p10",
+  "v9.37.0/IslaControl-v9.37.0.apk.p11"
  ],
  "notas": [
-  "Preguntas revisadas y corregidas",
-  "Adivinanzas con una sola respuesta",
-  "La resta con llevadas, bien explicada"
+  "Dos salas de escape nuevas",
+  "La galería del agua y el taller",
+  "Nombres de objetos en una línea"
  ]
 }
