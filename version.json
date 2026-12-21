@@ -1,24 +1,24 @@
 {
- "version": "9.34.0",
- "bytes": 175262096,
- "sha256": "a0796bca34e0320551390c950fcf7366fc0b74b6615bc1582089f0f1c58f05c0",
+ "version": "9.35.0",
+ "bytes": 175282576,
+ "sha256": "2e138d86cce1c19968d0d7ba5d5f3961d9ae94d5e1e66499b137207e20b5960d",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.34.0/IslaControl-v9.34.0.apk.p01",
-  "v9.34.0/IslaControl-v9.34.0.apk.p02",
-  "v9.34.0/IslaControl-v9.34.0.apk.p03",
-  "v9.34.0/IslaControl-v9.34.0.apk.p04",
-  "v9.34.0/IslaControl-v9.34.0.apk.p05",
-  "v9.34.0/IslaControl-v9.34.0.apk.p06",
-  "v9.34.0/IslaControl-v9.34.0.apk.p07",
-  "v9.34.0/IslaControl-v9.34.0.apk.p08",
-  "v9.34.0/IslaControl-v9.34.0.apk.p09",
-  "v9.34.0/IslaControl-v9.34.0.apk.p10",
-  "v9.34.0/IslaControl-v9.34.0.apk.p11"
+  "v9.35.0/IslaControl-v9.35.0.apk.p01",
+  "v9.35.0/IslaControl-v9.35.0.apk.p02",
+  "v9.35.0/IslaControl-v9.35.0.apk.p03",
+  "v9.35.0/IslaControl-v9.35.0.apk.p04",
+  "v9.35.0/IslaControl-v9.35.0.apk.p05",
+  "v9.35.0/IslaControl-v9.35.0.apk.p06",
+  "v9.35.0/IslaControl-v9.35.0.apk.p07",
+  "v9.35.0/IslaControl-v9.35.0.apk.p08",
+  "v9.35.0/IslaControl-v9.35.0.apk.p09",
+  "v9.35.0/IslaControl-v9.35.0.apk.p10",
+  "v9.35.0/IslaControl-v9.35.0.apk.p11"
  ],
  "notas": [
-  "Responder y cerrar ya cuenta en la isla",
-  "La meta diaria paga cada día",
-  "Arena de ciencias y textos arreglados"
+  "Nuevo bosque: Pozo de las Nieves",
+  "Nieve, un pozo de piedra y hielo",
+  "Dos casos nuevos en el Faro"
  ]
 }
