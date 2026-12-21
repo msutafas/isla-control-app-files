@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.38.0** (175 MB)
+**Versión más reciente · newest version: 9.39.0** (175 MB)
 
-- Las cuentas siguen a la vista
-- Resta: el 1 junto al de abajo
-- Pista solo cuando ayuda
+- El reloj de sol: mira la sombra
+- A mediodía la sombra va al norte
+- Mañana, mediodía y tarde
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.38.0` · the pieces are on the branch `v9.38.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.39.0` · the pieces are on the branch `v9.39.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.38.0.apk.p* > IslaControl-v9.38.0.apk
-sha256sum IslaControl-v9.38.0.apk
+cat IslaControl-v9.39.0.apk.p* > IslaControl-v9.39.0.apk
+sha256sum IslaControl-v9.39.0.apk
 ```
 
-sha256: `f0b79f974cdd47fda3ffb66fa974eb5302122817de6b00f245c07aa8fe28694f`
+sha256: `b93d84e245c4caed52606b9b818d5abbe3c78e3fcbac8c21a0a80adc63b48f18`
