@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.35.0** (175 MB)
+**Versión más reciente · newest version: 9.36.0** (175 MB)
 
-- Nuevo bosque: Pozo de las Nieves
-- Nieve, un pozo de piedra y hielo
-- Dos casos nuevos en el Faro
+- Preguntas revisadas y corregidas
+- Adivinanzas con una sola respuesta
+- La resta con llevadas, bien explicada
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.35.0` · the pieces are on the branch `v9.35.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.36.0` · the pieces are on the branch `v9.36.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.35.0.apk.p* > IslaControl-v9.35.0.apk
-sha256sum IslaControl-v9.35.0.apk
+cat IslaControl-v9.36.0.apk.p* > IslaControl-v9.36.0.apk
+sha256sum IslaControl-v9.36.0.apk
 ```
 
-sha256: `2e138d86cce1c19968d0d7ba5d5f3961d9ae94d5e1e66499b137207e20b5960d`
+sha256: `637ab3def34d3d025cd690cbf233499f2b86361604ee4a6d41fbbb01f004f2dd`
