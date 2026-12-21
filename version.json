@@ -1,24 +1,24 @@
 {
- "version": "9.39.0",
- "bytes": 175307152,
- "sha256": "b93d84e245c4caed52606b9b818d5abbe3c78e3fcbac8c21a0a80adc63b48f18",
+ "version": "9.40.0",
+ "bytes": 175319440,
+ "sha256": "6b770f577c81bb3e4ef3f973f4634cc502cd31be5f1e4921c54e0639f42ff786",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.39.0/IslaControl-v9.39.0.apk.p01",
-  "v9.39.0/IslaControl-v9.39.0.apk.p02",
-  "v9.39.0/IslaControl-v9.39.0.apk.p03",
-  "v9.39.0/IslaControl-v9.39.0.apk.p04",
-  "v9.39.0/IslaControl-v9.39.0.apk.p05",
-  "v9.39.0/IslaControl-v9.39.0.apk.p06",
-  "v9.39.0/IslaControl-v9.39.0.apk.p07",
-  "v9.39.0/IslaControl-v9.39.0.apk.p08",
-  "v9.39.0/IslaControl-v9.39.0.apk.p09",
-  "v9.39.0/IslaControl-v9.39.0.apk.p10",
-  "v9.39.0/IslaControl-v9.39.0.apk.p11"
+  "v9.40.0/IslaControl-v9.40.0.apk.p01",
+  "v9.40.0/IslaControl-v9.40.0.apk.p02",
+  "v9.40.0/IslaControl-v9.40.0.apk.p03",
+  "v9.40.0/IslaControl-v9.40.0.apk.p04",
+  "v9.40.0/IslaControl-v9.40.0.apk.p05",
+  "v9.40.0/IslaControl-v9.40.0.apk.p06",
+  "v9.40.0/IslaControl-v9.40.0.apk.p07",
+  "v9.40.0/IslaControl-v9.40.0.apk.p08",
+  "v9.40.0/IslaControl-v9.40.0.apk.p09",
+  "v9.40.0/IslaControl-v9.40.0.apk.p10",
+  "v9.40.0/IslaControl-v9.40.0.apk.p11"
  ],
  "notas": [
-  "El reloj de sol: mira la sombra",
-  "A mediodía la sombra va al norte",
-  "Mañana, mediodía y tarde"
+  "Nueva: la fortaleza del bosque",
+  "Tres olas y tres candados",
+  "Un gran cofre al final"
  ]
 }
