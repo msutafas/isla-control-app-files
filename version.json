@@ -1,24 +1,24 @@
 {
- "version": "9.41.0",
- "bytes": 175323536,
- "sha256": "d2ff4efd9598642fa5b33634b4c93f6da0f990f7961b743ce839b73c452b8e3c",
+ "version": "9.42.0",
+ "bytes": 175327632,
+ "sha256": "1da6d0298a0e76d8efb414265be2154bdcb0dd4a0d63b62bcf65917252ea6487",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.41.0/IslaControl-v9.41.0.apk.p01",
-  "v9.41.0/IslaControl-v9.41.0.apk.p02",
-  "v9.41.0/IslaControl-v9.41.0.apk.p03",
-  "v9.41.0/IslaControl-v9.41.0.apk.p04",
-  "v9.41.0/IslaControl-v9.41.0.apk.p05",
-  "v9.41.0/IslaControl-v9.41.0.apk.p06",
-  "v9.41.0/IslaControl-v9.41.0.apk.p07",
-  "v9.41.0/IslaControl-v9.41.0.apk.p08",
-  "v9.41.0/IslaControl-v9.41.0.apk.p09",
-  "v9.41.0/IslaControl-v9.41.0.apk.p10",
-  "v9.41.0/IslaControl-v9.41.0.apk.p11"
+  "v9.42.0/IslaControl-v9.42.0.apk.p01",
+  "v9.42.0/IslaControl-v9.42.0.apk.p02",
+  "v9.42.0/IslaControl-v9.42.0.apk.p03",
+  "v9.42.0/IslaControl-v9.42.0.apk.p04",
+  "v9.42.0/IslaControl-v9.42.0.apk.p05",
+  "v9.42.0/IslaControl-v9.42.0.apk.p06",
+  "v9.42.0/IslaControl-v9.42.0.apk.p07",
+  "v9.42.0/IslaControl-v9.42.0.apk.p08",
+  "v9.42.0/IslaControl-v9.42.0.apk.p09",
+  "v9.42.0/IslaControl-v9.42.0.apk.p10",
+  "v9.42.0/IslaControl-v9.42.0.apk.p11"
  ],
  "notas": [
-  "La fortaleza, arreglada",
-  "Sin muros invisibles en la niebla",
-  "El reloj de sol, más fácil de usar"
+  "99 noches jugadas de una vez",
+  "Fuego: coger agua junto a la charca",
+  "Dos casos nuevos en Misterio"
  ]
 }

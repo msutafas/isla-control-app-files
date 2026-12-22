@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.41.0** (175 MB)
+**Versión más reciente · newest version: 9.42.0** (175 MB)
 
-- La fortaleza, arreglada
-- Sin muros invisibles en la niebla
-- El reloj de sol, más fácil de usar
+- 99 noches jugadas de una vez
+- Fuego: coger agua junto a la charca
+- Dos casos nuevos en Misterio
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.41.0` · the pieces are on the branch `v9.41.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.42.0` · the pieces are on the branch `v9.42.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.41.0.apk.p* > IslaControl-v9.41.0.apk
-sha256sum IslaControl-v9.41.0.apk
+cat IslaControl-v9.42.0.apk.p* > IslaControl-v9.42.0.apk
+sha256sum IslaControl-v9.42.0.apk
 ```
 
-sha256: `d2ff4efd9598642fa5b33634b4c93f6da0f990f7961b743ce839b73c452b8e3c`
+sha256: `1da6d0298a0e76d8efb414265be2154bdcb0dd4a0d63b62bcf65917252ea6487`
