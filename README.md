@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.44.0** (175 MB)
+**Versión más reciente · newest version: 9.45.0** (175 MB)
 
-- Dos casos nuevos en Misterio: el gofio y el dibujo mojado.
-- Pistas más claras en dos casos de Misterio.
-- Diez adivinanzas nuevas.
+- Nueva Copa de los Gigantes: pinar, acantilados y colores.
+- Seis peces nuevos y nueve animales nuevos en el safari.
+- Dos casos nuevos en Misterio del Faro.
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.44.0` · the pieces are on the branch `v9.44.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.45.0` · the pieces are on the branch `v9.45.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.44.0.apk.p* > IslaControl-v9.44.0.apk
-sha256sum IslaControl-v9.44.0.apk
+cat IslaControl-v9.45.0.apk.p* > IslaControl-v9.45.0.apk
+sha256sum IslaControl-v9.45.0.apk
 ```
 
-sha256: `2f4822c2f59fe6caa7d1e7403c933b905ac7260ed8baee471c103d21aed3b051`
+sha256: `50d571a45da3e35598c9da3bd4257e32d3d537b5324c260d4f16b1a50e709afe`
