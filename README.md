@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.42.0** (175 MB)
+**Versión más reciente · newest version: 9.43.0** (175 MB)
 
-- 99 noches jugadas de una vez
-- Fuego: coger agua junto a la charca
-- Dos casos nuevos en Misterio
+- Dos salas nuevas: salinas y tubo de lava
+- Dos casos nuevos en Misterio del Faro
+- Diez adivinanzas nuevas
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.42.0` · the pieces are on the branch `v9.42.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.43.0` · the pieces are on the branch `v9.43.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.42.0.apk.p* > IslaControl-v9.42.0.apk
-sha256sum IslaControl-v9.42.0.apk
+cat IslaControl-v9.43.0.apk.p* > IslaControl-v9.43.0.apk
+sha256sum IslaControl-v9.43.0.apk
 ```
 
-sha256: `1da6d0298a0e76d8efb414265be2154bdcb0dd4a0d63b62bcf65917252ea6487`
+sha256: `c0f82daa863744c998a6b5d8b29c5fae06decbbc463672f57b4f70a221e06edf`
