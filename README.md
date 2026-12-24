@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.45.0** (175 MB)
+**Versión más reciente · newest version: 9.46.0** (175 MB)
 
-- Nueva Copa de los Gigantes: pinar, acantilados y colores.
-- Seis peces nuevos y nueve animales nuevos en el safari.
-- Dos casos nuevos en Misterio del Faro.
+- Dos regatas nuevas: Tiempo de Levante y La Escalera.
+- Dos apañadas nuevas: La Vega y Los Dos Machos.
+- Reparto del agua: Los Cinco Caños, con quintos.
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.45.0` · the pieces are on the branch `v9.45.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.46.0` · the pieces are on the branch `v9.46.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.45.0.apk.p* > IslaControl-v9.45.0.apk
-sha256sum IslaControl-v9.45.0.apk
+cat IslaControl-v9.46.0.apk.p* > IslaControl-v9.46.0.apk
+sha256sum IslaControl-v9.46.0.apk
 ```
 
-sha256: `50d571a45da3e35598c9da3bd4257e32d3d537b5324c260d4f16b1a50e709afe`
+sha256: `fd64949f6ef92045261dbf704d481045b9fff53c4fb6c36190b7044760010790`
