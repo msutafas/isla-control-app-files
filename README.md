@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.47.0** (175 MB)
+**Versión más reciente · newest version: 9.48.0** (175 MB)
 
-- Dos casos nuevos en Misterio: el huevo y la bici.
-- Los sitios nuevos dicen «¡nueva!» en las listas.
-- Arreglos en La Vega y Los Dos Machos.
+- Mundos que se pausan al salir de la app
+- Arreglos en huerto, pueblo, tesoro y mina
+- Diez adivinanzas y dos casos nuevos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.47.0` · the pieces are on the branch `v9.47.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.48.0` · the pieces are on the branch `v9.48.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.47.0.apk.p* > IslaControl-v9.47.0.apk
-sha256sum IslaControl-v9.47.0.apk
+cat IslaControl-v9.48.0.apk.p* > IslaControl-v9.48.0.apk
+sha256sum IslaControl-v9.48.0.apk
 ```
 
-sha256: `db5771d238d39fd50e517682d21ad6fde5caff12b1beca90d41ea6ae35afa9e5`
+sha256: `1374d0ccd42800cd7900a6e1213faff89f35c8917ecf1c8e6533c0dec53abee8`

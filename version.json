@@ -1,24 +1,24 @@
 {
- "version": "9.47.0",
- "bytes": 175357690,
- "sha256": "db5771d238d39fd50e517682d21ad6fde5caff12b1beca90d41ea6ae35afa9e5",
+ "version": "9.48.0",
+ "bytes": 175361786,
+ "sha256": "1374d0ccd42800cd7900a6e1213faff89f35c8917ecf1c8e6533c0dec53abee8",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.47.0/IslaControl-v9.47.0.apk.p01",
-  "v9.47.0/IslaControl-v9.47.0.apk.p02",
-  "v9.47.0/IslaControl-v9.47.0.apk.p03",
-  "v9.47.0/IslaControl-v9.47.0.apk.p04",
-  "v9.47.0/IslaControl-v9.47.0.apk.p05",
-  "v9.47.0/IslaControl-v9.47.0.apk.p06",
-  "v9.47.0/IslaControl-v9.47.0.apk.p07",
-  "v9.47.0/IslaControl-v9.47.0.apk.p08",
-  "v9.47.0/IslaControl-v9.47.0.apk.p09",
-  "v9.47.0/IslaControl-v9.47.0.apk.p10",
-  "v9.47.0/IslaControl-v9.47.0.apk.p11"
+  "v9.48.0/IslaControl-v9.48.0.apk.p01",
+  "v9.48.0/IslaControl-v9.48.0.apk.p02",
+  "v9.48.0/IslaControl-v9.48.0.apk.p03",
+  "v9.48.0/IslaControl-v9.48.0.apk.p04",
+  "v9.48.0/IslaControl-v9.48.0.apk.p05",
+  "v9.48.0/IslaControl-v9.48.0.apk.p06",
+  "v9.48.0/IslaControl-v9.48.0.apk.p07",
+  "v9.48.0/IslaControl-v9.48.0.apk.p08",
+  "v9.48.0/IslaControl-v9.48.0.apk.p09",
+  "v9.48.0/IslaControl-v9.48.0.apk.p10",
+  "v9.48.0/IslaControl-v9.48.0.apk.p11"
  ],
  "notas": [
-  "Dos casos nuevos en Misterio: el huevo y la bici.",
-  "Los sitios nuevos dicen «¡nueva!» en las listas.",
-  "Arreglos en La Vega y Los Dos Machos."
+  "Mundos que se pausan al salir de la app",
+  "Arreglos en huerto, pueblo, tesoro y mina",
+  "Diez adivinanzas y dos casos nuevos"
  ]
 }
