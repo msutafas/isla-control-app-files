@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.46.0** (175 MB)
+**Versión más reciente · newest version: 9.47.0** (175 MB)
 
-- Dos regatas nuevas: Tiempo de Levante y La Escalera.
-- Dos apañadas nuevas: La Vega y Los Dos Machos.
-- Reparto del agua: Los Cinco Caños, con quintos.
+- Dos casos nuevos en Misterio: el huevo y la bici.
+- Los sitios nuevos dicen «¡nueva!» en las listas.
+- Arreglos en La Vega y Los Dos Machos.
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.46.0` · the pieces are on the branch `v9.46.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.47.0` · the pieces are on the branch `v9.47.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.46.0.apk.p* > IslaControl-v9.46.0.apk
-sha256sum IslaControl-v9.46.0.apk
+cat IslaControl-v9.47.0.apk.p* > IslaControl-v9.47.0.apk
+sha256sum IslaControl-v9.47.0.apk
 ```
 
-sha256: `fd64949f6ef92045261dbf704d481045b9fff53c4fb6c36190b7044760010790`
+sha256: `db5771d238d39fd50e517682d21ad6fde5caff12b1beca90d41ea6ae35afa9e5`
