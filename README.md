@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.48.0** (175 MB)
+**Versión más reciente · newest version: 9.49.0** (175 MB)
 
-- Mundos que se pausan al salir de la app
-- Arreglos en huerto, pueblo, tesoro y mina
-- Diez adivinanzas y dos casos nuevos
+- Todo se pausa al bajar las notificaciones
+- Arreglos en safari, pesca y la cueva
+- Diez adivinanzas nuevas
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.48.0` · the pieces are on the branch `v9.48.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.49.0` · the pieces are on the branch `v9.49.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.48.0.apk.p* > IslaControl-v9.48.0.apk
-sha256sum IslaControl-v9.48.0.apk
+cat IslaControl-v9.49.0.apk.p* > IslaControl-v9.49.0.apk
+sha256sum IslaControl-v9.49.0.apk
 ```
 
-sha256: `1374d0ccd42800cd7900a6e1213faff89f35c8917ecf1c8e6533c0dec53abee8`
+sha256: `43220b7d42cd5aabaeb4cb3db4d5367e47993afcfc35d6c00e91ee9b8db28597`
