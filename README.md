@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.51.0** (175 MB)
+**Versión más reciente · newest version: 9.52.0** (175 MB)
 
-- Arreglos en la isla, salas y cuentas
-- Los Cinco Caños piden quintos y décimos
-- Diez adivinanzas nuevas
+- Amansa un lobo con el silbo gomero
+- Tu perro bardino te protege de noche
+- Arreglo en una lectura
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.51.0` · the pieces are on the branch `v9.51.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.52.0` · the pieces are on the branch `v9.52.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.51.0.apk.p* > IslaControl-v9.51.0.apk
-sha256sum IslaControl-v9.51.0.apk
+cat IslaControl-v9.52.0.apk.p* > IslaControl-v9.52.0.apk
+sha256sum IslaControl-v9.52.0.apk
 ```
 
-sha256: `ce374018fd8b554bdf9595bbd07c8caf3bbf0f9fe881f9e8580808941f272e13`
+sha256: `d6c4f001da9bec9e0d8c49255eb23ed266f2e67fb352c7b0ba91e67e4b2020df`
