@@ -1,24 +1,24 @@
 {
- "version": "9.49.0",
- "bytes": 175365882,
- "sha256": "43220b7d42cd5aabaeb4cb3db4d5367e47993afcfc35d6c00e91ee9b8db28597",
+ "version": "9.50.0",
+ "bytes": 175369978,
+ "sha256": "8f78f1c912046eb0a0fe2815668b05bc5d6d88547cc4ce36ca5d98010abe97d7",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.49.0/IslaControl-v9.49.0.apk.p01",
-  "v9.49.0/IslaControl-v9.49.0.apk.p02",
-  "v9.49.0/IslaControl-v9.49.0.apk.p03",
-  "v9.49.0/IslaControl-v9.49.0.apk.p04",
-  "v9.49.0/IslaControl-v9.49.0.apk.p05",
-  "v9.49.0/IslaControl-v9.49.0.apk.p06",
-  "v9.49.0/IslaControl-v9.49.0.apk.p07",
-  "v9.49.0/IslaControl-v9.49.0.apk.p08",
-  "v9.49.0/IslaControl-v9.49.0.apk.p09",
-  "v9.49.0/IslaControl-v9.49.0.apk.p10",
-  "v9.49.0/IslaControl-v9.49.0.apk.p11"
+  "v9.50.0/IslaControl-v9.50.0.apk.p01",
+  "v9.50.0/IslaControl-v9.50.0.apk.p02",
+  "v9.50.0/IslaControl-v9.50.0.apk.p03",
+  "v9.50.0/IslaControl-v9.50.0.apk.p04",
+  "v9.50.0/IslaControl-v9.50.0.apk.p05",
+  "v9.50.0/IslaControl-v9.50.0.apk.p06",
+  "v9.50.0/IslaControl-v9.50.0.apk.p07",
+  "v9.50.0/IslaControl-v9.50.0.apk.p08",
+  "v9.50.0/IslaControl-v9.50.0.apk.p09",
+  "v9.50.0/IslaControl-v9.50.0.apk.p10",
+  "v9.50.0/IslaControl-v9.50.0.apk.p11"
  ],
  "notas": [
-  "Todo se pausa al bajar las notificaciones",
-  "Arreglos en safari, pesca y la cueva",
-  "Diez adivinanzas nuevas"
+  "El bosque guarda tu mochila siempre",
+  "Arreglos en carreras, combate y Blaster",
+  "Dos casos nuevos en el Faro"
  ]
 }
