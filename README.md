@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.50.0** (175 MB)
+**Versión más reciente · newest version: 9.51.0** (175 MB)
 
-- El bosque guarda tu mochila siempre
-- Arreglos en carreras, combate y Blaster
-- Dos casos nuevos en el Faro
+- Arreglos en la isla, salas y cuentas
+- Los Cinco Caños piden quintos y décimos
+- Diez adivinanzas nuevas
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.50.0` · the pieces are on the branch `v9.50.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.51.0` · the pieces are on the branch `v9.51.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.50.0.apk.p* > IslaControl-v9.50.0.apk
-sha256sum IslaControl-v9.50.0.apk
+cat IslaControl-v9.51.0.apk.p* > IslaControl-v9.51.0.apk
+sha256sum IslaControl-v9.51.0.apk
 ```
 
-sha256: `8f78f1c912046eb0a0fe2815668b05bc5d6d88547cc4ce36ca5d98010abe97d7`
+sha256: `ce374018fd8b554bdf9595bbd07c8caf3bbf0f9fe881f9e8580808941f272e13`
