@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.52.0** (175 MB)
+**Versión más reciente · newest version: 9.53.0** (175 MB)
 
-- Amansa un lobo con el silbo gomero
-- Tu perro bardino te protege de noche
-- Arreglo en una lectura
+- Duerme en tu cabaña si la hoguera aguanta
+- La noche pasa deprisa mientras duermes
+- Arreglos en el bosque
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.52.0` · the pieces are on the branch `v9.52.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.53.0` · the pieces are on the branch `v9.53.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.52.0.apk.p* > IslaControl-v9.52.0.apk
-sha256sum IslaControl-v9.52.0.apk
+cat IslaControl-v9.53.0.apk.p* > IslaControl-v9.53.0.apk
+sha256sum IslaControl-v9.53.0.apk
 ```
 
-sha256: `d6c4f001da9bec9e0d8c49255eb23ed266f2e67fb352c7b0ba91e67e4b2020df`
+sha256: `c92114573a8820a70a2ddf98e4996b11267de035654971bfe34e1d5a1ae304a3`

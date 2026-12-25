@@ -1,24 +1,24 @@
 {
- "version": "9.52.0",
- "bytes": 175386362,
- "sha256": "d6c4f001da9bec9e0d8c49255eb23ed266f2e67fb352c7b0ba91e67e4b2020df",
+ "version": "9.53.0",
+ "bytes": 175390458,
+ "sha256": "c92114573a8820a70a2ddf98e4996b11267de035654971bfe34e1d5a1ae304a3",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.52.0/IslaControl-v9.52.0.apk.p01",
-  "v9.52.0/IslaControl-v9.52.0.apk.p02",
-  "v9.52.0/IslaControl-v9.52.0.apk.p03",
-  "v9.52.0/IslaControl-v9.52.0.apk.p04",
-  "v9.52.0/IslaControl-v9.52.0.apk.p05",
-  "v9.52.0/IslaControl-v9.52.0.apk.p06",
-  "v9.52.0/IslaControl-v9.52.0.apk.p07",
-  "v9.52.0/IslaControl-v9.52.0.apk.p08",
-  "v9.52.0/IslaControl-v9.52.0.apk.p09",
-  "v9.52.0/IslaControl-v9.52.0.apk.p10",
-  "v9.52.0/IslaControl-v9.52.0.apk.p11"
+  "v9.53.0/IslaControl-v9.53.0.apk.p01",
+  "v9.53.0/IslaControl-v9.53.0.apk.p02",
+  "v9.53.0/IslaControl-v9.53.0.apk.p03",
+  "v9.53.0/IslaControl-v9.53.0.apk.p04",
+  "v9.53.0/IslaControl-v9.53.0.apk.p05",
+  "v9.53.0/IslaControl-v9.53.0.apk.p06",
+  "v9.53.0/IslaControl-v9.53.0.apk.p07",
+  "v9.53.0/IslaControl-v9.53.0.apk.p08",
+  "v9.53.0/IslaControl-v9.53.0.apk.p09",
+  "v9.53.0/IslaControl-v9.53.0.apk.p10",
+  "v9.53.0/IslaControl-v9.53.0.apk.p11"
  ],
  "notas": [
-  "Amansa un lobo con el silbo gomero",
-  "Tu perro bardino te protege de noche",
-  "Arreglo en una lectura"
+  "Duerme en tu cabaña si la hoguera aguanta",
+  "La noche pasa deprisa mientras duermes",
+  "Arreglos en el bosque"
  ]
 }
