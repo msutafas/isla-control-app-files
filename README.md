@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.57.0** (175 MB)
+**Versión más reciente · newest version: 9.58.0** (175 MB)
 
-- Nueva sala: la cueva pintada
-- Dos casos nuevos en el Misterio del Faro
-- Arreglos y pruebas
+- Arreglos en la heladería y en Mi Pueblo
+- Los muros del Blaster ya no se encogen
+- Botones del Obby lejos de la cámara
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.57.0` · the pieces are on the branch `v9.57.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.58.0` · the pieces are on the branch `v9.58.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.57.0.apk.p* > IslaControl-v9.57.0.apk
-sha256sum IslaControl-v9.57.0.apk
+cat IslaControl-v9.58.0.apk.p* > IslaControl-v9.58.0.apk
+sha256sum IslaControl-v9.58.0.apk
 ```
 
-sha256: `0be7427ef5e40a6ed9ab933a2128af9d506e06f3d2d8acd239a2d86b54f54d8c`
+sha256: `5de648aa993c0d1cabaed8ec0ec15a6cacf5f894d5d3593648136e6b27e2ee82`
