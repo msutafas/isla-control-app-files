@@ -1,24 +1,24 @@
 {
- "version": "9.56.0",
- "bytes": 175454072,
- "sha256": "f71d4a42c642469c9fbd427294f4307fd9142a767d7cce05736446228f303810",
+ "version": "9.57.0",
+ "bytes": 175458168,
+ "sha256": "0be7427ef5e40a6ed9ab933a2128af9d506e06f3d2d8acd239a2d86b54f54d8c",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.56.0/IslaControl-v9.56.0.apk.p01",
-  "v9.56.0/IslaControl-v9.56.0.apk.p02",
-  "v9.56.0/IslaControl-v9.56.0.apk.p03",
-  "v9.56.0/IslaControl-v9.56.0.apk.p04",
-  "v9.56.0/IslaControl-v9.56.0.apk.p05",
-  "v9.56.0/IslaControl-v9.56.0.apk.p06",
-  "v9.56.0/IslaControl-v9.56.0.apk.p07",
-  "v9.56.0/IslaControl-v9.56.0.apk.p08",
-  "v9.56.0/IslaControl-v9.56.0.apk.p09",
-  "v9.56.0/IslaControl-v9.56.0.apk.p10",
-  "v9.56.0/IslaControl-v9.56.0.apk.p11"
+  "v9.57.0/IslaControl-v9.57.0.apk.p01",
+  "v9.57.0/IslaControl-v9.57.0.apk.p02",
+  "v9.57.0/IslaControl-v9.57.0.apk.p03",
+  "v9.57.0/IslaControl-v9.57.0.apk.p04",
+  "v9.57.0/IslaControl-v9.57.0.apk.p05",
+  "v9.57.0/IslaControl-v9.57.0.apk.p06",
+  "v9.57.0/IslaControl-v9.57.0.apk.p07",
+  "v9.57.0/IslaControl-v9.57.0.apk.p08",
+  "v9.57.0/IslaControl-v9.57.0.apk.p09",
+  "v9.57.0/IslaControl-v9.57.0.apk.p10",
+  "v9.57.0/IslaControl-v9.57.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: la Montaña de Tindaya",
-  "Ordeña las cabras y haz queso majorero",
-  "Arreglos en el taller y el bosque"
+  "Nueva sala: la cueva pintada",
+  "Dos casos nuevos en el Misterio del Faro",
+  "Arreglos y pruebas"
  ]
 }

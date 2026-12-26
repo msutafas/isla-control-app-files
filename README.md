@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.56.0** (175 MB)
+**Versión más reciente · newest version: 9.57.0** (175 MB)
 
-- Nuevo bosque: la Montaña de Tindaya
-- Ordeña las cabras y haz queso majorero
-- Arreglos en el taller y el bosque
+- Nueva sala: la cueva pintada
+- Dos casos nuevos en el Misterio del Faro
+- Arreglos y pruebas
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.56.0` · the pieces are on the branch `v9.56.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.57.0` · the pieces are on the branch `v9.57.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.56.0.apk.p* > IslaControl-v9.56.0.apk
-sha256sum IslaControl-v9.56.0.apk
+cat IslaControl-v9.57.0.apk.p* > IslaControl-v9.57.0.apk
+sha256sum IslaControl-v9.57.0.apk
 ```
 
-sha256: `f71d4a42c642469c9fbd427294f4307fd9142a767d7cce05736446228f303810`
+sha256: `0be7427ef5e40a6ed9ab933a2128af9d506e06f3d2d8acd239a2d86b54f54d8c`
