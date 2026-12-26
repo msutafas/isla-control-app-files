@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.54.0** (175 MB)
+**Versión más reciente · newest version: 9.55.0** (175 MB)
 
-- Busca hierro con el imán y mejora el taller
-- Un yunque y una fragua en el campamento
-- Diez adivinanzas nuevas
+- Dos casos nuevos en el Misterio del Faro
+- Arreglos del perro, la cama y la fragua
+- Tu perro te sigue en la nueva aventura
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.54.0` · the pieces are on the branch `v9.54.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.55.0` · the pieces are on the branch `v9.55.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.54.0.apk.p* > IslaControl-v9.54.0.apk
-sha256sum IslaControl-v9.54.0.apk
+cat IslaControl-v9.55.0.apk.p* > IslaControl-v9.55.0.apk
+sha256sum IslaControl-v9.55.0.apk
 ```
 
-sha256: `5ef264bbb1ac8a036402b63503673714965cee5495edd3ccdb31807d8309d23f`
+sha256: `fb0046124121ab75e2ce03d98d07b9e40846f39e00357ce683c86cff6dfaa9af`
