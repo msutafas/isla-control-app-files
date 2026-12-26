@@ -1,24 +1,24 @@
 {
- "version": "9.55.0",
- "bytes": 175429298,
- "sha256": "fb0046124121ab75e2ce03d98d07b9e40846f39e00357ce683c86cff6dfaa9af",
+ "version": "9.56.0",
+ "bytes": 175454072,
+ "sha256": "f71d4a42c642469c9fbd427294f4307fd9142a767d7cce05736446228f303810",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.55.0/IslaControl-v9.55.0.apk.p01",
-  "v9.55.0/IslaControl-v9.55.0.apk.p02",
-  "v9.55.0/IslaControl-v9.55.0.apk.p03",
-  "v9.55.0/IslaControl-v9.55.0.apk.p04",
-  "v9.55.0/IslaControl-v9.55.0.apk.p05",
-  "v9.55.0/IslaControl-v9.55.0.apk.p06",
-  "v9.55.0/IslaControl-v9.55.0.apk.p07",
-  "v9.55.0/IslaControl-v9.55.0.apk.p08",
-  "v9.55.0/IslaControl-v9.55.0.apk.p09",
-  "v9.55.0/IslaControl-v9.55.0.apk.p10",
-  "v9.55.0/IslaControl-v9.55.0.apk.p11"
+  "v9.56.0/IslaControl-v9.56.0.apk.p01",
+  "v9.56.0/IslaControl-v9.56.0.apk.p02",
+  "v9.56.0/IslaControl-v9.56.0.apk.p03",
+  "v9.56.0/IslaControl-v9.56.0.apk.p04",
+  "v9.56.0/IslaControl-v9.56.0.apk.p05",
+  "v9.56.0/IslaControl-v9.56.0.apk.p06",
+  "v9.56.0/IslaControl-v9.56.0.apk.p07",
+  "v9.56.0/IslaControl-v9.56.0.apk.p08",
+  "v9.56.0/IslaControl-v9.56.0.apk.p09",
+  "v9.56.0/IslaControl-v9.56.0.apk.p10",
+  "v9.56.0/IslaControl-v9.56.0.apk.p11"
  ],
  "notas": [
-  "Dos casos nuevos en el Misterio del Faro",
-  "Arreglos del perro, la cama y la fragua",
-  "Tu perro te sigue en la nueva aventura"
+  "Nuevo bosque: la Montaña de Tindaya",
+  "Ordeña las cabras y haz queso majorero",
+  "Arreglos en el taller y el bosque"
  ]
 }
