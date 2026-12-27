@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.60.0** (175 MB)
+**Versión más reciente · newest version: 9.61.0** (176 MB)
 
-- Nuevo bosque: el Pinar de Vilaflor
-- La tea del pino viejo arde el doble
-- Arreglos en arenas, Defensa y la Mina
+- Nuevo: Amigos del monte en todos los bosques
+- Un baifo, un lagarto tizón y un cernícalo
+- Silba la serie de números y te seguirán
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.60.0` · the pieces are on the branch `v9.60.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.61.0` · the pieces are on the branch `v9.61.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.60.0.apk.p* > IslaControl-v9.60.0.apk
-sha256sum IslaControl-v9.60.0.apk
+cat IslaControl-v9.61.0.apk.p* > IslaControl-v9.61.0.apk
+sha256sum IslaControl-v9.61.0.apk
 ```
 
-sha256: `faadcd1181ca305b71e19a76fa7f380d60906331fcceba328e432a94a1847af6`
+sha256: `3698eccc25d2448e6a11d8010aa4ad1ac776cf11fcd7085d6ca6b07d77e60fed`
