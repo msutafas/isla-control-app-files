@@ -1,24 +1,24 @@
 {
- "version": "9.63.0",
- "bytes": 175569156,
- "sha256": "588fafe6312bf5334c0bc2b994bb5ffed54ab60fa69bb7b8978ad3b941fe2cbe",
+ "version": "9.64.0",
+ "bytes": 175597828,
+ "sha256": "80fa7540c9cfab2c209d0fd5920839ff027f422908ebba4e5a98cb20569e0d9a",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.63.0/IslaControl-v9.63.0.apk.p01",
-  "v9.63.0/IslaControl-v9.63.0.apk.p02",
-  "v9.63.0/IslaControl-v9.63.0.apk.p03",
-  "v9.63.0/IslaControl-v9.63.0.apk.p04",
-  "v9.63.0/IslaControl-v9.63.0.apk.p05",
-  "v9.63.0/IslaControl-v9.63.0.apk.p06",
-  "v9.63.0/IslaControl-v9.63.0.apk.p07",
-  "v9.63.0/IslaControl-v9.63.0.apk.p08",
-  "v9.63.0/IslaControl-v9.63.0.apk.p09",
-  "v9.63.0/IslaControl-v9.63.0.apk.p10",
-  "v9.63.0/IslaControl-v9.63.0.apk.p11"
+  "v9.64.0/IslaControl-v9.64.0.apk.p01",
+  "v9.64.0/IslaControl-v9.64.0.apk.p02",
+  "v9.64.0/IslaControl-v9.64.0.apk.p03",
+  "v9.64.0/IslaControl-v9.64.0.apk.p04",
+  "v9.64.0/IslaControl-v9.64.0.apk.p05",
+  "v9.64.0/IslaControl-v9.64.0.apk.p06",
+  "v9.64.0/IslaControl-v9.64.0.apk.p07",
+  "v9.64.0/IslaControl-v9.64.0.apk.p08",
+  "v9.64.0/IslaControl-v9.64.0.apk.p09",
+  "v9.64.0/IslaControl-v9.64.0.apk.p10",
+  "v9.64.0/IslaControl-v9.64.0.apk.p11"
  ],
  "notas": [
-  "Nuevo: El Garoé, el árbol de la niebla",
-  "Recoge el agua de la niebla cada día",
-  "Mapa más grande con la leyenda al lado"
+  "Nuevo: dos finales en el bosque",
+  "Rescata a todos para el final feliz",
+  "Nuevo: Modo valiente, solo para valientes"
  ]
 }
