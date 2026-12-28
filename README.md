@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.62.0** (176 MB)
+**Versión más reciente · newest version: 9.63.0** (176 MB)
 
-- Nuevo: los Guardianes de la noche
-- Un lagarto y un cangrejo gigantes
-- Cálmalos respondiendo bien, sin pelear
+- Nuevo: El Garoé, el árbol de la niebla
+- Recoge el agua de la niebla cada día
+- Mapa más grande con la leyenda al lado
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.62.0` · the pieces are on the branch `v9.62.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.63.0` · the pieces are on the branch `v9.63.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.62.0.apk.p* > IslaControl-v9.62.0.apk
-sha256sum IslaControl-v9.62.0.apk
+cat IslaControl-v9.63.0.apk.p* > IslaControl-v9.63.0.apk
+sha256sum IslaControl-v9.63.0.apk
 ```
 
-sha256: `658ab32a441876c80220bac947d0d6e2799367dc5ea92448dec959abb303c0fe`
+sha256: `588fafe6312bf5334c0bc2b994bb5ffed54ab60fa69bb7b8978ad3b941fe2cbe`
