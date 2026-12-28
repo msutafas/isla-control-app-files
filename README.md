@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.61.0** (176 MB)
+**Versión más reciente · newest version: 9.62.0** (176 MB)
 
-- Nuevo: Amigos del monte en todos los bosques
-- Un baifo, un lagarto tizón y un cernícalo
-- Silba la serie de números y te seguirán
+- Nuevo: los Guardianes de la noche
+- Un lagarto y un cangrejo gigantes
+- Cálmalos respondiendo bien, sin pelear
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.61.0` · the pieces are on the branch `v9.61.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.62.0` · the pieces are on the branch `v9.62.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.61.0.apk.p* > IslaControl-v9.61.0.apk
-sha256sum IslaControl-v9.61.0.apk
+cat IslaControl-v9.62.0.apk.p* > IslaControl-v9.62.0.apk
+sha256sum IslaControl-v9.62.0.apk
 ```
 
-sha256: `3698eccc25d2448e6a11d8010aa4ad1ac776cf11fcd7085d6ca6b07d77e60fed`
+sha256: `658ab32a441876c80220bac947d0d6e2799367dc5ea92448dec959abb303c0fe`

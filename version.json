@@ -1,24 +1,24 @@
 {
- "version": "9.61.0",
- "bytes": 175507716,
- "sha256": "3698eccc25d2448e6a11d8010aa4ad1ac776cf11fcd7085d6ca6b07d77e60fed",
+ "version": "9.62.0",
+ "bytes": 175536388,
+ "sha256": "658ab32a441876c80220bac947d0d6e2799367dc5ea92448dec959abb303c0fe",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.61.0/IslaControl-v9.61.0.apk.p01",
-  "v9.61.0/IslaControl-v9.61.0.apk.p02",
-  "v9.61.0/IslaControl-v9.61.0.apk.p03",
-  "v9.61.0/IslaControl-v9.61.0.apk.p04",
-  "v9.61.0/IslaControl-v9.61.0.apk.p05",
-  "v9.61.0/IslaControl-v9.61.0.apk.p06",
-  "v9.61.0/IslaControl-v9.61.0.apk.p07",
-  "v9.61.0/IslaControl-v9.61.0.apk.p08",
-  "v9.61.0/IslaControl-v9.61.0.apk.p09",
-  "v9.61.0/IslaControl-v9.61.0.apk.p10",
-  "v9.61.0/IslaControl-v9.61.0.apk.p11"
+  "v9.62.0/IslaControl-v9.62.0.apk.p01",
+  "v9.62.0/IslaControl-v9.62.0.apk.p02",
+  "v9.62.0/IslaControl-v9.62.0.apk.p03",
+  "v9.62.0/IslaControl-v9.62.0.apk.p04",
+  "v9.62.0/IslaControl-v9.62.0.apk.p05",
+  "v9.62.0/IslaControl-v9.62.0.apk.p06",
+  "v9.62.0/IslaControl-v9.62.0.apk.p07",
+  "v9.62.0/IslaControl-v9.62.0.apk.p08",
+  "v9.62.0/IslaControl-v9.62.0.apk.p09",
+  "v9.62.0/IslaControl-v9.62.0.apk.p10",
+  "v9.62.0/IslaControl-v9.62.0.apk.p11"
  ],
  "notas": [
-  "Nuevo: Amigos del monte en todos los bosques",
-  "Un baifo, un lagarto tizón y un cernícalo",
-  "Silba la serie de números y te seguirán"
+  "Nuevo: los Guardianes de la noche",
+  "Un lagarto y un cangrejo gigantes",
+  "Cálmalos respondiendo bien, sin pelear"
  ]
 }
