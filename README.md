@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.67.0** (176 MB)
+**Versión más reciente · newest version: 9.68.0** (176 MB)
 
-- La mesa de la fiesta: Carnaval, Canarias y Finados
-- Máscara simétrica, kilos y gramos, castañas
-- Arreglos de textos en las fiestas
+- San Juan llega al bosque
+- Arreglos en Misterio del Faro y en las salas
+- Un rincón sin salida junto a la cabaña, arreglado
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.67.0` · the pieces are on the branch `v9.67.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.68.0` · the pieces are on the branch `v9.68.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.67.0.apk.p* > IslaControl-v9.67.0.apk
-sha256sum IslaControl-v9.67.0.apk
+cat IslaControl-v9.68.0.apk.p* > IslaControl-v9.68.0.apk
+sha256sum IslaControl-v9.68.0.apk
 ```
 
-sha256: `53d71f0f71efff54f3d388b759e4cb3b2046ba1760fd8d4651c94282d0ed6c4e`
+sha256: `b214472032c177a8b8971210f5239e2baea018e9759076607684d024fec8d657`
