@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.65.0** (176 MB)
+**Versión más reciente · newest version: 9.66.0** (176 MB)
 
-- Nochevieja: las doce uvas en el bosque
-- Reyes: agua y paja para los camellos
-- Arreglos en los botones del campamento
+- Los guardianes y el Gran Oso, mejor explicados
+- La comida de los animales sale del almacén
+- Arreglos en el búho, el cernícalo y los camellos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.65.0` · the pieces are on the branch `v9.65.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.66.0` · the pieces are on the branch `v9.66.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.65.0.apk.p* > IslaControl-v9.65.0.apk
-sha256sum IslaControl-v9.65.0.apk
+cat IslaControl-v9.66.0.apk.p* > IslaControl-v9.66.0.apk
+sha256sum IslaControl-v9.66.0.apk
 ```
 
-sha256: `c085f6e9c8dcf665da208bb4f554e65c5c260b7c860374e568c4eb04a0726d71`
+sha256: `4f710c84cfee5176cd625c089d75dbca68adbbcaf58ed1ba929b0b11ea74defc`
