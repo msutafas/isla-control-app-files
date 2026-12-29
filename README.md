@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.68.0** (176 MB)
+**Versión más reciente · newest version: 9.69.0** (176 MB)
 
-- San Juan llega al bosque
-- Arreglos en Misterio del Faro y en las salas
-- Un rincón sin salida junto a la cabaña, arreglado
+- Dos casos nuevos en Misterio del Faro
+- Diez adivinanzas nuevas en las salas
+- Pequeños arreglos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.68.0` · the pieces are on the branch `v9.68.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.69.0` · the pieces are on the branch `v9.69.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.68.0.apk.p* > IslaControl-v9.68.0.apk
-sha256sum IslaControl-v9.68.0.apk
+cat IslaControl-v9.69.0.apk.p* > IslaControl-v9.69.0.apk
+sha256sum IslaControl-v9.69.0.apk
 ```
 
-sha256: `b214472032c177a8b8971210f5239e2baea018e9759076607684d024fec8d657`
+sha256: `e2d934de9af74ed994e5bfe9841a320d3354b0fb2c42dfa941834be178ab4c47`
