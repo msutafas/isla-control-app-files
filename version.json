@@ -1,24 +1,24 @@
 {
- "version": "9.70.0",
- "bytes": 175704324,
- "sha256": "338b69dd422655d045fdfa6d180ff67183a8feba9ffab1611a1e2800ada5cc5a",
+ "version": "9.71.0",
+ "bytes": 175737092,
+ "sha256": "7e38b5ce4581408b7f4d842a4736ef6c1749ed6fc859c9d3838bda15b22d8182",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.70.0/IslaControl-v9.70.0.apk.p01",
-  "v9.70.0/IslaControl-v9.70.0.apk.p02",
-  "v9.70.0/IslaControl-v9.70.0.apk.p03",
-  "v9.70.0/IslaControl-v9.70.0.apk.p04",
-  "v9.70.0/IslaControl-v9.70.0.apk.p05",
-  "v9.70.0/IslaControl-v9.70.0.apk.p06",
-  "v9.70.0/IslaControl-v9.70.0.apk.p07",
-  "v9.70.0/IslaControl-v9.70.0.apk.p08",
-  "v9.70.0/IslaControl-v9.70.0.apk.p09",
-  "v9.70.0/IslaControl-v9.70.0.apk.p10",
-  "v9.70.0/IslaControl-v9.70.0.apk.p11"
+  "v9.71.0/IslaControl-v9.71.0.apk.p01",
+  "v9.71.0/IslaControl-v9.71.0.apk.p02",
+  "v9.71.0/IslaControl-v9.71.0.apk.p03",
+  "v9.71.0/IslaControl-v9.71.0.apk.p04",
+  "v9.71.0/IslaControl-v9.71.0.apk.p05",
+  "v9.71.0/IslaControl-v9.71.0.apk.p06",
+  "v9.71.0/IslaControl-v9.71.0.apk.p07",
+  "v9.71.0/IslaControl-v9.71.0.apk.p08",
+  "v9.71.0/IslaControl-v9.71.0.apk.p09",
+  "v9.71.0/IslaControl-v9.71.0.apk.p10",
+  "v9.71.0/IslaControl-v9.71.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Tuneras de Guatiza",
-  "La cochinilla: recoger, secar y moler",
-  "Números grandes con la grana"
+  "Nuevo bosque: Tomateros de La Aldea",
+  "Recoge tomates con fracciones",
+  "Arreglos y mejoras"
  ]
 }

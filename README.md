@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.70.0** (176 MB)
+**Versión más reciente · newest version: 9.71.0** (176 MB)
 
-- Nuevo bosque: Tuneras de Guatiza
-- La cochinilla: recoger, secar y moler
-- Números grandes con la grana
+- Nuevo bosque: Tomateros de La Aldea
+- Recoge tomates con fracciones
+- Arreglos y mejoras
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.70.0` · the pieces are on the branch `v9.70.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.71.0` · the pieces are on the branch `v9.71.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.70.0.apk.p* > IslaControl-v9.70.0.apk
-sha256sum IslaControl-v9.70.0.apk
+cat IslaControl-v9.71.0.apk.p* > IslaControl-v9.71.0.apk
+sha256sum IslaControl-v9.71.0.apk
 ```
 
-sha256: `338b69dd422655d045fdfa6d180ff67183a8feba9ffab1611a1e2800ada5cc5a`
+sha256: `7e38b5ce4581408b7f4d842a4736ef6c1749ed6fc859c9d3838bda15b22d8182`
