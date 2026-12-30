@@ -1,24 +1,24 @@
 {
- "version": "9.71.0",
- "bytes": 175737092,
- "sha256": "7e38b5ce4581408b7f4d842a4736ef6c1749ed6fc859c9d3838bda15b22d8182",
+ "version": "9.72.0",
+ "bytes": 175778052,
+ "sha256": "69963994d211e626c348686e070394081064ac24632924adbd64cf45191eac63",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.71.0/IslaControl-v9.71.0.apk.p01",
-  "v9.71.0/IslaControl-v9.71.0.apk.p02",
-  "v9.71.0/IslaControl-v9.71.0.apk.p03",
-  "v9.71.0/IslaControl-v9.71.0.apk.p04",
-  "v9.71.0/IslaControl-v9.71.0.apk.p05",
-  "v9.71.0/IslaControl-v9.71.0.apk.p06",
-  "v9.71.0/IslaControl-v9.71.0.apk.p07",
-  "v9.71.0/IslaControl-v9.71.0.apk.p08",
-  "v9.71.0/IslaControl-v9.71.0.apk.p09",
-  "v9.71.0/IslaControl-v9.71.0.apk.p10",
-  "v9.71.0/IslaControl-v9.71.0.apk.p11"
+  "v9.72.0/IslaControl-v9.72.0.apk.p01",
+  "v9.72.0/IslaControl-v9.72.0.apk.p02",
+  "v9.72.0/IslaControl-v9.72.0.apk.p03",
+  "v9.72.0/IslaControl-v9.72.0.apk.p04",
+  "v9.72.0/IslaControl-v9.72.0.apk.p05",
+  "v9.72.0/IslaControl-v9.72.0.apk.p06",
+  "v9.72.0/IslaControl-v9.72.0.apk.p07",
+  "v9.72.0/IslaControl-v9.72.0.apk.p08",
+  "v9.72.0/IslaControl-v9.72.0.apk.p09",
+  "v9.72.0/IslaControl-v9.72.0.apk.p10",
+  "v9.72.0/IslaControl-v9.72.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Tomateros de La Aldea",
-  "Recoge tomates con fracciones",
+  "Nuevo: el tubo volcánico",
+  "Abre los derrumbes midiendo",
   "Arreglos y mejoras"
  ]
 }

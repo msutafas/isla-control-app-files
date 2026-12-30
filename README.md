@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.71.0** (176 MB)
+**Versión más reciente · newest version: 9.72.0** (176 MB)
 
-- Nuevo bosque: Tomateros de La Aldea
-- Recoge tomates con fracciones
+- Nuevo: el tubo volcánico
+- Abre los derrumbes midiendo
 - Arreglos y mejoras
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.71.0` · the pieces are on the branch `v9.71.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.72.0` · the pieces are on the branch `v9.72.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.71.0.apk.p* > IslaControl-v9.71.0.apk
-sha256sum IslaControl-v9.71.0.apk
+cat IslaControl-v9.72.0.apk.p* > IslaControl-v9.72.0.apk
+sha256sum IslaControl-v9.72.0.apk
 ```
 
-sha256: `7e38b5ce4581408b7f4d842a4736ef6c1749ed6fc859c9d3838bda15b22d8182`
+sha256: `69963994d211e626c348686e070394081064ac24632924adbd64cf45191eac63`
