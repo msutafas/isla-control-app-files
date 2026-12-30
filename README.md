@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.69.0** (176 MB)
+**Versión más reciente · newest version: 9.70.0** (176 MB)
 
-- Dos casos nuevos en Misterio del Faro
-- Diez adivinanzas nuevas en las salas
-- Pequeños arreglos
+- Nuevo bosque: Tuneras de Guatiza
+- La cochinilla: recoger, secar y moler
+- Números grandes con la grana
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.69.0` · the pieces are on the branch `v9.69.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.70.0` · the pieces are on the branch `v9.70.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.69.0.apk.p* > IslaControl-v9.69.0.apk
-sha256sum IslaControl-v9.69.0.apk
+cat IslaControl-v9.70.0.apk.p* > IslaControl-v9.70.0.apk
+sha256sum IslaControl-v9.70.0.apk
 ```
 
-sha256: `e2d934de9af74ed994e5bfe9841a320d3354b0fb2c42dfa941834be178ab4c47`
+sha256: `338b69dd422655d045fdfa6d180ff67183a8feba9ffab1611a1e2800ada5cc5a`
