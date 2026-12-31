@@ -1,24 +1,24 @@
 {
- "version": "9.73.0",
- "bytes": 175831300,
- "sha256": "9509cea9de5b642add10c1c5f4b02ff04a0a2433dabd59b0c161b65679af0039",
+ "version": "9.74.0",
+ "bytes": 175847684,
+ "sha256": "1f98e8cd1b033a1e3929804fcb4b4d60c3899e508b623c3520cb37384d35c130",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.73.0/IslaControl-v9.73.0.apk.p01",
-  "v9.73.0/IslaControl-v9.73.0.apk.p02",
-  "v9.73.0/IslaControl-v9.73.0.apk.p03",
-  "v9.73.0/IslaControl-v9.73.0.apk.p04",
-  "v9.73.0/IslaControl-v9.73.0.apk.p05",
-  "v9.73.0/IslaControl-v9.73.0.apk.p06",
-  "v9.73.0/IslaControl-v9.73.0.apk.p07",
-  "v9.73.0/IslaControl-v9.73.0.apk.p08",
-  "v9.73.0/IslaControl-v9.73.0.apk.p09",
-  "v9.73.0/IslaControl-v9.73.0.apk.p10",
-  "v9.73.0/IslaControl-v9.73.0.apk.p11"
+  "v9.74.0/IslaControl-v9.74.0.apk.p01",
+  "v9.74.0/IslaControl-v9.74.0.apk.p02",
+  "v9.74.0/IslaControl-v9.74.0.apk.p03",
+  "v9.74.0/IslaControl-v9.74.0.apk.p04",
+  "v9.74.0/IslaControl-v9.74.0.apk.p05",
+  "v9.74.0/IslaControl-v9.74.0.apk.p06",
+  "v9.74.0/IslaControl-v9.74.0.apk.p07",
+  "v9.74.0/IslaControl-v9.74.0.apk.p08",
+  "v9.74.0/IslaControl-v9.74.0.apk.p09",
+  "v9.74.0/IslaControl-v9.74.0.apk.p10",
+  "v9.74.0/IslaControl-v9.74.0.apk.p11"
  ],
  "notas": [
-  "Nuevo bosque: Cercados de Teno",
-  "Dos misterios y diez adivinanzas",
-  "Arreglos y mejoras"
+  "Dos salas de escape nuevas",
+  "El bosque: arreglos y mejoras",
+  "Jugar con amigos: arreglos"
  ]
 }

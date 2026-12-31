@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.73.0** (176 MB)
+**Versión más reciente · newest version: 9.74.0** (176 MB)
 
-- Nuevo bosque: Cercados de Teno
-- Dos misterios y diez adivinanzas
-- Arreglos y mejoras
+- Dos salas de escape nuevas
+- El bosque: arreglos y mejoras
+- Jugar con amigos: arreglos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.73.0` · the pieces are on the branch `v9.73.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.74.0` · the pieces are on the branch `v9.74.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.73.0.apk.p* > IslaControl-v9.73.0.apk
-sha256sum IslaControl-v9.73.0.apk
+cat IslaControl-v9.74.0.apk.p* > IslaControl-v9.74.0.apk
+sha256sum IslaControl-v9.74.0.apk
 ```
 
-sha256: `9509cea9de5b642add10c1c5f4b02ff04a0a2433dabd59b0c161b65679af0039`
+sha256: `1f98e8cd1b033a1e3929804fcb4b4d60c3899e508b623c3520cb37384d35c130`
