@@ -1,9 +1,9 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.72.0** (176 MB)
+**Versión más reciente · newest version: 9.73.0** (176 MB)
 
-- Nuevo: el tubo volcánico
-- Abre los derrumbes midiendo
+- Nuevo bosque: Cercados de Teno
+- Dos misterios y diez adivinanzas
 - Arreglos y mejoras
 
 ## Español
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.72.0` · the pieces are on the branch `v9.72.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.73.0` · the pieces are on the branch `v9.73.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.72.0.apk.p* > IslaControl-v9.72.0.apk
-sha256sum IslaControl-v9.72.0.apk
+cat IslaControl-v9.73.0.apk.p* > IslaControl-v9.73.0.apk
+sha256sum IslaControl-v9.73.0.apk
 ```
 
-sha256: `69963994d211e626c348686e070394081064ac24632924adbd64cf45191eac63`
+sha256: `9509cea9de5b642add10c1c5f4b02ff04a0a2433dabd59b0c161b65679af0039`

@@ -1,24 +1,24 @@
 {
- "version": "9.72.0",
- "bytes": 175778052,
- "sha256": "69963994d211e626c348686e070394081064ac24632924adbd64cf45191eac63",
+ "version": "9.73.0",
+ "bytes": 175831300,
+ "sha256": "9509cea9de5b642add10c1c5f4b02ff04a0a2433dabd59b0c161b65679af0039",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.72.0/IslaControl-v9.72.0.apk.p01",
-  "v9.72.0/IslaControl-v9.72.0.apk.p02",
-  "v9.72.0/IslaControl-v9.72.0.apk.p03",
-  "v9.72.0/IslaControl-v9.72.0.apk.p04",
-  "v9.72.0/IslaControl-v9.72.0.apk.p05",
-  "v9.72.0/IslaControl-v9.72.0.apk.p06",
-  "v9.72.0/IslaControl-v9.72.0.apk.p07",
-  "v9.72.0/IslaControl-v9.72.0.apk.p08",
-  "v9.72.0/IslaControl-v9.72.0.apk.p09",
-  "v9.72.0/IslaControl-v9.72.0.apk.p10",
-  "v9.72.0/IslaControl-v9.72.0.apk.p11"
+  "v9.73.0/IslaControl-v9.73.0.apk.p01",
+  "v9.73.0/IslaControl-v9.73.0.apk.p02",
+  "v9.73.0/IslaControl-v9.73.0.apk.p03",
+  "v9.73.0/IslaControl-v9.73.0.apk.p04",
+  "v9.73.0/IslaControl-v9.73.0.apk.p05",
+  "v9.73.0/IslaControl-v9.73.0.apk.p06",
+  "v9.73.0/IslaControl-v9.73.0.apk.p07",
+  "v9.73.0/IslaControl-v9.73.0.apk.p08",
+  "v9.73.0/IslaControl-v9.73.0.apk.p09",
+  "v9.73.0/IslaControl-v9.73.0.apk.p10",
+  "v9.73.0/IslaControl-v9.73.0.apk.p11"
  ],
  "notas": [
-  "Nuevo: el tubo volcánico",
-  "Abre los derrumbes midiendo",
+  "Nuevo bosque: Cercados de Teno",
+  "Dos misterios y diez adivinanzas",
   "Arreglos y mejoras"
  ]
 }
