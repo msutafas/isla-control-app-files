@@ -1,14 +1,14 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.74.0** (176 MB)
+**Versión más reciente · newest version: 9.75.0** (176 MB)
 
-- Dos salas de escape nuevas
-- El bosque: arreglos y mejoras
-- Jugar con amigos: arreglos
+- Nuevo bosque: la Dehesa de El Hierro
+- Código para recuperar el PIN de padres
+- La fecha del juego ya no se adelanta
 
 ## Español
 
-Aquí se guarda la versión más reciente del juego Isla Control para Android, cortada en 11 trozos.
+Aquí se guarda la versión más reciente del juego Isla Control para Android, cortada en 12 trozos.
 **No hace falta descargar nada de aquí a mano.** Cuando el juego se abre con internet mira el archivo
 `version.json`; si hay una versión más nueva pregunta «¿Actualizar?», baja los trozos mientras se sigue
 jugando, comprueba que el archivo está entero y se lo pasa a Android para instalarlo.
@@ -20,7 +20,7 @@ jugando, comprueba que el archivo está entero y se lo pasa a Android para insta
 
 ## English
 
-This repository holds the newest version of the Android game Isla Control, cut into 11 pieces.
+This repository holds the newest version of the Android game Isla Control, cut into 12 pieces.
 **Nothing here needs to be downloaded by hand.** When the game opens with internet it reads
 `version.json`; if there is a newer version it asks «¿Actualizar?», downloads the pieces while play goes
 on, checks that the file is whole and hands it to Android to install.
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.74.0` · the pieces are on the branch `v9.74.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.75.0` · the pieces are on the branch `v9.75.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.74.0.apk.p* > IslaControl-v9.74.0.apk
-sha256sum IslaControl-v9.74.0.apk
+cat IslaControl-v9.75.0.apk.p* > IslaControl-v9.75.0.apk
+sha256sum IslaControl-v9.75.0.apk
 ```
 
-sha256: `1f98e8cd1b033a1e3929804fcb4b4d60c3899e508b623c3520cb37384d35c130`
+sha256: `90ce5a3bd72aab96ca07875c0594d80a1e2fc4ef4cd264cbbf4ca7a2077d0e60`
