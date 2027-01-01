@@ -1,25 +1,25 @@
 {
- "version": "9.75.0",
- "bytes": 176421580,
- "sha256": "90ce5a3bd72aab96ca07875c0594d80a1e2fc4ef4cd264cbbf4ca7a2077d0e60",
+ "version": "9.76.0",
+ "bytes": 176458444,
+ "sha256": "41a6b1fd3d30960d70f4bf8d4acfbfb5d8291f14e1735c7fdc6d8dc788ef14e0",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.75.0/IslaControl-v9.75.0.apk.p01",
-  "v9.75.0/IslaControl-v9.75.0.apk.p02",
-  "v9.75.0/IslaControl-v9.75.0.apk.p03",
-  "v9.75.0/IslaControl-v9.75.0.apk.p04",
-  "v9.75.0/IslaControl-v9.75.0.apk.p05",
-  "v9.75.0/IslaControl-v9.75.0.apk.p06",
-  "v9.75.0/IslaControl-v9.75.0.apk.p07",
-  "v9.75.0/IslaControl-v9.75.0.apk.p08",
-  "v9.75.0/IslaControl-v9.75.0.apk.p09",
-  "v9.75.0/IslaControl-v9.75.0.apk.p10",
-  "v9.75.0/IslaControl-v9.75.0.apk.p11",
-  "v9.75.0/IslaControl-v9.75.0.apk.p12"
+  "v9.76.0/IslaControl-v9.76.0.apk.p01",
+  "v9.76.0/IslaControl-v9.76.0.apk.p02",
+  "v9.76.0/IslaControl-v9.76.0.apk.p03",
+  "v9.76.0/IslaControl-v9.76.0.apk.p04",
+  "v9.76.0/IslaControl-v9.76.0.apk.p05",
+  "v9.76.0/IslaControl-v9.76.0.apk.p06",
+  "v9.76.0/IslaControl-v9.76.0.apk.p07",
+  "v9.76.0/IslaControl-v9.76.0.apk.p08",
+  "v9.76.0/IslaControl-v9.76.0.apk.p09",
+  "v9.76.0/IslaControl-v9.76.0.apk.p10",
+  "v9.76.0/IslaControl-v9.76.0.apk.p11",
+  "v9.76.0/IslaControl-v9.76.0.apk.p12"
  ],
  "notas": [
-  "Nuevo bosque: la Dehesa de El Hierro",
-  "Código para recuperar el PIN de padres",
-  "La fecha del juego ya no se adelanta"
+  "Nuevo: la erupción del volcán en el bosque",
+  "Los avisos ya no tapan las respuestas",
+  "El entrenamiento no repite temas"
  ]
 }
