@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.77.0** (176 MB)
+**Versión más reciente · newest version: 9.78.0** (177 MB)
 
-- Diez adivinanzas, dos casos y dos salas nuevas
-- Mejoras en el PIN de padres
-- La fecha del juego, más segura
+- Nuevo bosque: El Jable de Soo
+- Dos lecturas nuevas y más acertijos
+- Arreglos al jugar con amigos
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.77.0` · the pieces are on the branch `v9.77.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.78.0` · the pieces are on the branch `v9.78.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.77.0.apk.p* > IslaControl-v9.77.0.apk
-sha256sum IslaControl-v9.77.0.apk
+cat IslaControl-v9.78.0.apk.p* > IslaControl-v9.78.0.apk
+sha256sum IslaControl-v9.78.0.apk
 ```
 
-sha256: `945ac87bc5e3eea5eb96057022f078e0464c9ddf8cf39b5d82512b9bdeaa366d`
+sha256: `1b0daaf7d31a442faa2cac0d9a858ffc662bc65008d01c713bc4731bef8527eb`
