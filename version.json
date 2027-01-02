@@ -1,25 +1,25 @@
 {
- "version": "9.78.0",
- "bytes": 177294484,
- "sha256": "1b0daaf7d31a442faa2cac0d9a858ffc662bc65008d01c713bc4731bef8527eb",
+ "version": "9.79.0",
+ "bytes": 177319060,
+ "sha256": "cdf94c6f325b373b608a1384b9d552c96e98d869a68bc590adefa3f60fbc5d78",
  "parte_bytes": 16000000,
  "partes": [
-  "v9.78.0/IslaControl-v9.78.0.apk.p01",
-  "v9.78.0/IslaControl-v9.78.0.apk.p02",
-  "v9.78.0/IslaControl-v9.78.0.apk.p03",
-  "v9.78.0/IslaControl-v9.78.0.apk.p04",
-  "v9.78.0/IslaControl-v9.78.0.apk.p05",
-  "v9.78.0/IslaControl-v9.78.0.apk.p06",
-  "v9.78.0/IslaControl-v9.78.0.apk.p07",
-  "v9.78.0/IslaControl-v9.78.0.apk.p08",
-  "v9.78.0/IslaControl-v9.78.0.apk.p09",
-  "v9.78.0/IslaControl-v9.78.0.apk.p10",
-  "v9.78.0/IslaControl-v9.78.0.apk.p11",
-  "v9.78.0/IslaControl-v9.78.0.apk.p12"
+  "v9.79.0/IslaControl-v9.79.0.apk.p01",
+  "v9.79.0/IslaControl-v9.79.0.apk.p02",
+  "v9.79.0/IslaControl-v9.79.0.apk.p03",
+  "v9.79.0/IslaControl-v9.79.0.apk.p04",
+  "v9.79.0/IslaControl-v9.79.0.apk.p05",
+  "v9.79.0/IslaControl-v9.79.0.apk.p06",
+  "v9.79.0/IslaControl-v9.79.0.apk.p07",
+  "v9.79.0/IslaControl-v9.79.0.apk.p08",
+  "v9.79.0/IslaControl-v9.79.0.apk.p09",
+  "v9.79.0/IslaControl-v9.79.0.apk.p10",
+  "v9.79.0/IslaControl-v9.79.0.apk.p11",
+  "v9.79.0/IslaControl-v9.79.0.apk.p12"
  ],
  "notas": [
-  "Nuevo bosque: El Jable de Soo",
-  "Dos lecturas nuevas y más acertijos",
-  "Arreglos al jugar con amigos"
+  "Saco sorpresa en el bosque",
+  "Arreglos en huerto, laboratorio y más",
+  "Descanso al jugar seguido"
  ]
 }

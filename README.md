@@ -1,10 +1,10 @@
 # Isla Control — archivos de actualización · update files
 
-**Versión más reciente · newest version: 9.78.0** (177 MB)
+**Versión más reciente · newest version: 9.79.0** (177 MB)
 
-- Nuevo bosque: El Jable de Soo
-- Dos lecturas nuevas y más acertijos
-- Arreglos al jugar con amigos
+- Saco sorpresa en el bosque
+- Arreglos en huerto, laboratorio y más
+- Descanso al jugar seguido
 
 ## Español
 
@@ -31,12 +31,12 @@ on, checks that the file is whole and hands it to Android to install.
 
 ## El archivo entero · the whole file
 
-Los trozos están en la rama `v9.78.0` · the pieces are on the branch `v9.78.0`. Unidos en orden dan el
+Los trozos están en la rama `v9.79.0` · the pieces are on the branch `v9.79.0`. Unidos en orden dan el
 instalador · joined in order they make the installer:
 
 ```
-cat IslaControl-v9.78.0.apk.p* > IslaControl-v9.78.0.apk
-sha256sum IslaControl-v9.78.0.apk
+cat IslaControl-v9.79.0.apk.p* > IslaControl-v9.79.0.apk
+sha256sum IslaControl-v9.79.0.apk
 ```
 
-sha256: `1b0daaf7d31a442faa2cac0d9a858ffc662bc65008d01c713bc4731bef8527eb`
+sha256: `cdf94c6f325b373b608a1384b9d552c96e98d869a68bc590adefa3f60fbc5d78`
